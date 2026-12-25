@@ -1,0 +1,2913 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#e64a19">
+
+<title>Xiulin4kMods.ID</title>
+
+  <!-- ============================================================
+       ⚠️ GANTI "https://xiulin4kmods.example.com/" (muncul 3x di bawah)
+       dengan URL asli website Anda setelah deploy.
+       ============================================================ -->
+
+  <!-- Canonical & SEO -->
+  <link rel="canonical" href="https://xiulin4kmods.id.example.com/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+
+  <!-- ============================================================
+       SOCIAL SHARE PREVIEW
+       ============================================================ -->
+  <meta name="description" content="Platform download resmi untuk aplikasi, game, dan premium mods. Gratis, terbaru, dan terpercaya.">
+  <meta name="application-name" content="Xiulin4kMods.ID">
+  <meta name="apple-mobile-web-app-title" content="Xiulin4kMods.ID">
+
+  <!-- Open Graph: WhatsApp, Telegram, Instagram, TikTok, Facebook, Discord, LinkedIn -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Xiulin4kMods.ID">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://xiulin4kmods.id.example.com/">
+  <meta property="og:title" content="Xiulin4kMods.ID — Official Download Platform">
+  <meta property="og:description" content="Platform download resmi untuk aplikasi, game, dan premium mods. Gratis, terbaru, dan terpercaya.">
+  <meta property="og:image" content="https://i.postimg.cc/pV7cNCVj/file-000000009bb08207886d1d98aae5c317.png">
+  <meta property="og:image:secure_url" content="https://i.postimg.cc/pV7cNCVj/file-000000009bb08207886d1d98aae5c317.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="512">
+  <meta property="og:image:height" content="512">
+  <meta property="og:image:alt" content="Xiulin4kMods.ID icon — blue play button logo">
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Xiulin4kMods.ID — Official Download Platform">
+  <meta name="twitter:description" content="Platform download resmi untuk aplikasi, game, dan premium mods. Gratis, terbaru, dan terpercaya.">
+  <meta name="twitter:image" content="https://i.postimg.cc/pV7cNCVj/file-000000009bb08207886d1d98aae5c317.png">
+  <meta name="twitter:image:alt" content="Xiulin4kMods.ID icon — blue play button logo">
+
+  <link rel="icon" type="image/png" href="ic_launcher.png">
+  <link rel="apple-touch-icon" href="ic_launcher.png">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Xiulin4kMods.ID",
+  "alternateName": "Xiulin 4k Mods",
+  "url": "https://xiulin4kmods.id/",
+  "description": "Xiulin4kMods.ID — Official Download Platform untuk aplikasi, game, dan premium mods. Gratis, terbaru, dan terpercaya.",
+  "image": "https://i.supaimg.com/948f12ac-64d9-4638-8700-dc285f01ffa5/3cba163f-6a6a-42da-b9d6-cfb9d6c6b9d1.png",
+  "logo": "https://i.supaimg.com/948f12ac-64d9-4638-8700-dc285f01ffa5/3cba163f-6a6a-42da-b9d6-cfb9d6c6b9d1.png",
+  "inLanguage": "id-ID",
+  "author": { "@type": "Person", "name": "Andre Aditia Pratama" },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Xiulin4kMods.ID",
+    "logo": { "@type": "ImageObject", "url": "https://i.supaimg.com/948f12ac-64d9-4638-8700-dc285f01ffa5/3cba163f-6a6a-42da-b9d6-cfb9d6c6b9d1.png" }
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://xiulin4kmods.id/#search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js" defer></script>
+<script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-database-compat.js" defer></script>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap');
+:root{--bg:#100d0b;--panel:#1d1713;--panel2:#241b16;--text:#f7f1e8;--muted:#a79c91;--accent:#e64a19;--accent2:#ff7b3d;--line:#382920;--nav:rgba(20,14,12,.92);--cream:#f1e6d2}
+*,*::before,*::after{box-sizing:border-box;text-transform:none !important}
+html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,Arial,sans-serif;min-height:100vh}button,input,textarea{font:inherit}button{cursor:pointer}a{color:inherit;text-decoration:none}.wrap{width:min(1120px,100% - 34px);margin:auto}
+.topbar{height:78px;display:flex;align-items:center;justify-content:space-between;gap:16px;border-bottom:1px solid rgba(255,255,255,.04)}
+.brand{display:flex;align-items:center;gap:12px;min-width:0}
+.brand img{width:52px;height:52px;object-fit:cover;border-radius:50%;border:1px solid #62402d}
+.brand-name{font-family:'Barlow Condensed',sans-serif;font-size:25px;font-weight:900;letter-spacing:.2px;line-height:1}
+.brand-name span{color:var(--accent2)}
+.tagline{font-size:11px;color:var(--muted);margin-top:5px}
+.top-actions{display:flex;align-items:center;gap:9px}
+.icon-btn{width:42px;height:42px;border:1px solid var(--line);background:var(--panel);color:var(--text);border-radius:50%;display:grid;place-items:center;position:relative;transition:.2s}
+.icon-btn:hover{border-color:var(--accent);background:#241b16}
+.icon-btn.active{border-color:var(--accent);background:#2a1d16;color:var(--accent2)}
+.icon-btn svg,.nav-item svg,.searchbox svg,.btn svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.notify-badge{position:absolute;top:-3px;right:-3px;min-width:16px;height:16px;padding:0 4px;border-radius:99px;background:var(--accent);color:#fff;font-size:9px;font-weight:800;display:none;align-items:center;justify-content:center;line-height:1;border:1.5px solid var(--bg);box-shadow:0 2px 6px rgba(230,74,25,.5)}
+.notify-badge.show{display:flex}
+.search-area{margin:22px 0 18px;display:flex;gap:10px}
+.searchbox{height:56px;display:flex;align-items:center;gap:10px;padding:0 10px 0 18px;background:var(--cream);color:#201811;border:1px solid #d9c7ad;clip-path:polygon(0 0,97% 0,100% 18%,100% 100%,3% 100%,0 82%);flex:1}
+.searchbox input{border:0;outline:0;background:transparent;width:100%;color:#201811;font-size:15px;min-width:0}
+.searchbox input::placeholder{color:#74695d}
+.searchbox svg{flex:none}
+.search-submit-btn{flex:none;border:0;height:38px;padding:0 15px;background:var(--accent);color:#fff;font-weight:800;font-size:12.5px;letter-spacing:.3px;clip-path:polygon(0 0,88% 0,100% 25%,100% 100%,12% 100%,0 75%);transition:.2s}
+.search-submit-btn:hover,.search-submit-btn:active{background:#ff5b27}
+.hero{position:relative;min-height:300px;border:1px solid #34271f;overflow:hidden;background:#18120f;margin:24px 0 24px;display:flex;align-items:end}
+.hero-slides{position:absolute;inset:0}
+.hero-slide{position:absolute;inset:0;opacity:0;transition:opacity .8s ease;background-position:center;background-size:cover}
+.hero-slide.active{opacity:1}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,7,9,.94) 0%,rgba(7,7,9,.73) 43%,rgba(7,7,9,.05) 100%),linear-gradient(0deg,rgba(0,0,0,.25),transparent 50%);pointer-events:none}
+.hero-content{position:relative;z-index:1;padding:34px;max-width:560px}
+.eyebrow{display:inline-flex;align-items:center;border:1px solid #594031;background:rgba(15,13,14,.8);border-radius:30px;padding:8px 13px;color:#f0b28e;font-size:11px;font-weight:700;letter-spacing:.8px}
+.hero h1{font-family:'Barlow Condensed',sans-serif;font-size:clamp(38px,7vw,62px);line-height:.95;margin:18px 0 10px;font-weight:900;max-width:540px}
+.hero p{color:#d0c5b9;margin:0 0 20px;max-width:420px;line-height:1.6;font-size:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 18px;background:var(--accent);color:#fff;border:0;font-weight:800;clip-path:polygon(0 0,92% 0,100% 25%,100% 100%,8% 100%,0 75%);transition:.2s}
+.btn:hover{background:#ff5b27;transform:translateY(-1px)}
+.btn.secondary{background:#30231c;border:1px solid #5a4030;clip-path:none;border-radius:12px}
+.section-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:30px 0 15px}
+.section-head h2{font-family:'Barlow Condensed',sans-serif;font-size:29px;margin:0;font-weight:800}
+.text-link{font-size:13px;color:var(--accent2);font-weight:700}
+.categories{display:flex;gap:9px;overflow:auto;padding:2px 0 8px;scrollbar-width:none}
+.categories::-webkit-scrollbar{display:none}
+.cat{white-space:nowrap;padding:13px 17px;background:var(--panel2);border:1px solid #39281e;color:#d8cec4;font-weight:700;font-size:13px;clip-path:polygon(0 0,92% 0,100% 20%,100% 100%,8% 100%,0 80%)}
+.cat.active{background:var(--accent);border-color:var(--accent);color:white}
+.cat small{opacity:.75}
+.count{color:var(--muted);font-size:12px;margin:8px 0 14px}
+.product-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.app-card{background:var(--panel);border:1px solid rgba(255,255,255,.025);border-left:4px solid var(--accent);display:flex;gap:13px;padding:13px;min-height:132px;position:relative;align-items:center;clip-path:polygon(0 0,96% 0,100% 12%,100% 100%,4% 100%,0 88%);cursor:pointer}
+
+.js-reveal .app-card{opacity:0;transform:translateY(26px);transition:opacity .55s cubic-bezier(.22,.61,.36,1), transform .55s cubic-bezier(.22,.61,.36,1);will-change:opacity, transform;}
+.js-reveal .app-card.reveal{opacity:1;transform:translateY(0);}
+@media (prefers-reduced-motion: reduce){.js-reveal .app-card{opacity:1 !important;transform:none !important;transition:none !important}}
+
+.app-card .app-icon{width:82px;height:82px;flex:none;border-radius:18px;object-fit:cover;background:#17110e;border:1px solid #3a2b22}
+.app-card .app-info{min-width:0;flex:1;padding-right:46px}
+.app-card h3{font-family:'Barlow Condensed',sans-serif;font-size:21px;line-height:1.05;margin:0 0 6px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+
+.app-card .app-dev{font-size:11px;color:var(--muted);font-weight:600;margin:0 0 5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;}
+
+.app-card .app-dl-row{display:flex;align-items:center;gap:5px;flex-wrap:wrap;margin:0 0 5px;}
+.app-card .app-dl-row .dl,
+.app-card .app-dl-row .app-up{display:inline-block;padding:3px 8px;border-radius:6px;font-size:10px;font-weight:700;line-height:1.3;}
+.app-card .app-dl-row .dl{background:#2a211c;border:1px solid #5a3b2b;color:var(--accent2);}
+.app-card .app-dl-row .app-up{background:#1f2a1b;border:1px solid #3a5a2a;color:#8fdc7a;}
+
+.app-card .app-meta{display:flex;flex-wrap:wrap;gap:6px}
+.app-card .app-meta span{background:#2a211c;border:1px solid #3d2e24;padding:4px 8px;border-radius:6px;font-size:10px;font-weight:700;color:#d9cec4}
+
+.app-card .open-product{top:calc(50% - 20px)}
+.open-product{position:absolute;right:10px;top:calc(50% - 20px);width:40px;height:40px;border:1px solid #514239;background:#2a211c;border-radius:50%;color:#eee;display:grid;place-items:center}
+.open-product svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:2}
+.feature-banner{margin:28px 0;padding:22px;background:linear-gradient(100deg,#251b15,#1a1512);border:1px solid #4b3325;display:flex;align-items:center;justify-content:space-between;gap:20px;clip-path:polygon(0 0,97% 0,100% 12%,100% 100%,3% 100%,0 88%)}
+.feature-banner h3{font-family:'Barlow Condensed',sans-serif;font-size:27px;margin:8px 0}
+.feature-banner p{color:var(--muted);font-size:13px;margin:0}
+.feature-actions{display:flex;gap:9px;flex-wrap:wrap}
+
+.see-all-wrap{display:flex;justify-content:center;margin:20px 0 4px}
+.see-all-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 28px;font-size:14px;font-weight:800;letter-spacing:.4px;background:linear-gradient(90deg,#e64a19,#d13d12);color:#fff;border:0;clip-path:polygon(0 0,92% 0,100% 25%,100% 100%,8% 100%,0 75%);transition:transform .15s,filter .15s;box-shadow:0 8px 22px rgba(230,74,25,.35);}
+.see-all-btn:hover{filter:brightness(1.1);transform:translateY(-2px)}
+.see-all-btn:active{transform:translateY(0)}
+.see-all-btn svg{width:18px;height:18px}
+
+#page-detail{width:100vw;margin-left:calc(50% - 50vw);padding-bottom:130px;background:var(--bg)}
+.detail-inner{width:min(1120px,100% - 28px);margin:auto}
+.detail-banner{position:relative;width:100%;height:230px;background-position:center;background-size:cover;border-bottom:1px solid #3a291f;background-color:#17110e}
+.detail-banner:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.45),rgba(16,13,11,.15) 45%,rgba(16,13,11,.95) 100%)}
+.detail-topbar{position:absolute;z-index:2;top:14px;left:14px;right:14px;display:flex;justify-content:space-between;align-items:center}
+.chamfer-btn{width:46px;height:46px;border:0;background:var(--accent);color:#fff;display:grid;place-items:center;clip-path:polygon(0 0,86% 0,100% 20%,100% 100%,14% 100%,0 80%);box-shadow:0 6px 18px rgba(0,0,0,.45)}
+.chamfer-btn svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.detail-header{position:relative;z-index:3;margin:-34px 0 0;background:#1b1512;border-left:4px solid var(--accent);padding:18px 18px 20px;clip-path:polygon(0 0,96% 0,100% 14%,100% 100%,4% 100%,0 86%)}
+.detail-badges{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.badge-cat{background:var(--accent);color:#fff;font-family:'Barlow Condensed',sans-serif;font-weight:800;font-size:14px;letter-spacing:.4px;padding:6px 14px;clip-path:polygon(0 0,90% 0,100% 30%,100% 100%,10% 100%,0 70%)}
+.badge-ver{background:#26201c;border:1px solid #44362d;color:#e7dcd1;font-weight:700;font-size:13px;padding:6px 12px;border-radius:8px}
+.detail-title{font-family:'Barlow Condensed',sans-serif;font-size:clamp(28px,6vw,40px);line-height:1;font-weight:900;margin:14px 0 0;color:#fff}
+.download-row{display:flex;gap:10px;margin:18px 0 16px;align-items:stretch}
+.download-main{flex:1;width:100%;display:flex;align-items:center;gap:14px;background:linear-gradient(90deg,#e64a19,#d13d12);color:#fff;border:0;padding:14px 18px;clip-path:polygon(0 0,95% 0,100% 22%,100% 100%,5% 100%,0 78%);text-align:left;cursor:pointer;transition:.2s;text-decoration:none}
+.download-main:hover{filter:brightness(1.08)}
+.dl-icon{width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.2);display:grid;place-items:center;flex:none}
+.dl-icon svg{width:22px;height:22px;stroke:#fff;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.dl-text strong{display:block;font-size:16px;font-weight:800;line-height:1.1}
+.dl-text small{display:block;font-size:11px;opacity:.9;margin-top:3px;letter-spacing:.4px}
+
+.stats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0 24px}
+.stat-box{background:#1b1512;border-left:4px solid var(--accent);padding:18px 8px 16px;text-align:center;clip-path:polygon(0 0,88% 0,100% 18%,100% 100%,12% 100%,0 82%);display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:116px}
+.stat-box svg{width:28px;height:28px;margin-bottom:8px;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.stat-box .ic-fire{color:#ff6b2c}
+.stat-box .ic-size{color:#a78bfa}
+.stat-box .ic-time{color:#34d399}
+.stat-box strong{display:block;font-size:19px;font-weight:800;color:#fff;line-height:1.2;margin-bottom:3px}
+.stat-box span{font-size:13px;color:#a79c91}
+
+.detail-h{font-family:'Barlow Condensed',sans-serif;font-size:24px;font-weight:800;margin:22px 0 12px;display:flex;align-items:center;gap:9px;color:#fff}
+.detail-h:before{content:"";width:5px;height:20px;background:var(--accent);display:inline-block;transform:skewX(-14deg)}
+.detail-desc{background:#1b1512;border-left:3px solid var(--accent);padding:16px;color:#d6ccc2;font-size:14px;line-height:1.65;clip-path:polygon(0 0,97% 0,100% 12%,100% 100%,3% 100%,0 88%)}
+
+.feature-list{display:grid;gap:9px}
+.feature-item{display:flex;align-items:center;gap:12px;background:#1b1512;padding:13px 15px;clip-path:polygon(0 0,96% 0,100% 14%,100% 100%,4% 100%,0 86%);color:#eee;font-size:14px;font-weight:600}
+.feature-tag{width:34px;height:24px;background:var(--accent);color:#fff;display:grid;place-items:center;flex:none;clip-path:polygon(0 0,82% 0,100% 25%,100% 75%,82% 100%,0 100%);transform:rotate(-8deg)}
+.feature-tag svg{width:15px;height:15px;stroke:#fff;fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+.safety-warning{display:flex;gap:14px;align-items:flex-start;background:rgba(234,179,8,.08);border-left:4px solid #eab308;padding:16px;margin-top:22px}
+.warn-icon{width:38px;height:38px;border-radius:50%;background:rgba(234,179,8,.16);border:1px solid rgba(234,179,8,.45);display:grid;place-items:center;flex:none;color:#eab308}
+.warn-icon svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.safety-warning h4{margin:0 0 6px;font-size:15px;color:#fff}
+.safety-warning p{margin:0;font-size:12.5px;line-height:1.55;color:#bdb2a8}
+
+.owner-card{background:var(--panel);border-left:4px solid var(--accent);padding:26px 20px;text-align:center;clip-path:polygon(0 0,96% 0,100% 10%,100% 100%,4% 100%,0 90%);margin-bottom:16px}
+.owner-photo{width:150px;height:150px;border-radius:50%;object-fit:cover;border:3px solid var(--accent);box-shadow:0 8px 24px rgba(0,0,0,.5);display:block;margin:0 auto 14px}
+.owner-name{font-family:'Barlow Condensed',sans-serif;font-size:30px;margin:0;font-weight:900;letter-spacing:.5px}
+.owner-name span{color:var(--accent2)}
+.owner-role{color:var(--accent2);font-weight:700;margin:6px 0 0;font-size:13px;letter-spacing:.6px}
+.owner-info-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:16px}
+.owner-info-box{background:var(--panel);border-left:3px solid var(--accent);padding:14px 16px;clip-path:polygon(0 0,94% 0,100% 16%,100% 100%,6% 100%,0 84%)}
+.owner-info-box small{color:var(--muted);font-size:11px;letter-spacing:.5px;font-weight:700}
+.owner-info-box strong{display:block;margin-top:4px;font-size:14px;color:#fff}
+
+/* ============ FLOATING PILL BOTTOM NAV + LIQUID GEL FOLLOW FINGER ============ */
+.bottom-nav{position:fixed;z-index:40;bottom:14px;left:0;right:0;background:transparent;border:0;box-shadow:none;pointer-events:none;padding:0 12px;}
+.bottom-nav:before{content:"";position:absolute;left:50%;bottom:-2px;transform:translateX(-50%);width:min(560px,calc(100% - 18px));height:26px;border-radius:50%;background:radial-gradient(ellipse at center,rgba(230,74,25,.42) 0%,rgba(255,123,61,.16) 52%,transparent 78%);filter:blur(8px);z-index:0;pointer-events:none;}
+.nav-inner{pointer-events:auto;position:relative;z-index:1;width:min(560px,100%);margin:auto;display:grid;grid-template-columns:repeat(5,1fr);align-items:center;min-height:74px;padding:8px 10px;background:linear-gradient(180deg,rgba(34,22,18,.92) 0%,rgba(18,12,10,.97) 100%);backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);border-radius:42px;border:1.5px solid rgba(255,118,56,.48);box-shadow:0 14px 34px rgba(0,0,0,.82),0 0 22px rgba(230,74,25,.28),inset 0 1px 1px rgba(255,255,255,.14),inset 0 -2px 6px rgba(0,0,0,.55);touch-action:none;user-select:none;-webkit-user-select:none;}
+.nav-liquid-aura{position:absolute;top:-13px;left:0;height:82px;width:64px;border-radius:50%;background:radial-gradient(ellipse at center,rgba(255,123,61,.56) 0%,rgba(230,74,25,.32) 48%,rgba(230,74,25,0) 76%);filter:blur(9px);z-index:1;pointer-events:none;transform-origin:center center;will-change:transform;opacity:.9;}
+.nav-liquid-pill{position:absolute;top:-13px;left:0;height:82px;width:56px;border-radius:28px;background:linear-gradient(145deg,#ff894b 0%,#e64a19 55%,#b62d06 100%);border:1.5px solid rgba(255,204,174,.68);box-shadow:0 10px 24px rgba(230,74,25,.58),0 0 0 1px rgba(255,160,110,.25),inset 0 3px 7px rgba(255,255,255,.4),inset 0 -4px 8px rgba(90,15,0,.4);z-index:2;pointer-events:none;transform-origin:center center;will-change:transform;overflow:hidden;backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);transition:filter .16s ease, border-color .16s ease;}
+.nav-liquid-pill:before{content:"";position:absolute;top:8px;left:14%;width:32%;height:6px;border-radius:99px;background:rgba(255,255,255,.52);transform:rotate(-10deg);filter:blur(.3px);pointer-events:none;}
+.nav-liquid-pill:after{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(ellipse at 30% 18%,rgba(255,255,255,.36) 0%,transparent 56%);pointer-events:none;transition:background .16s ease;}
+.nav-inner.is-dragging .nav-liquid-pill{border-color:rgba(255,224,204,.85);box-shadow:0 12px 28px rgba(230,74,25,.68),0 0 0 1.5px rgba(255,190,155,.45),inset 0 4px 9px rgba(255,255,255,.5),inset 0 -4px 8px rgba(90,15,0,.38);}
+.nav-inner.is-pressing .nav-liquid-pill{filter:brightness(.93) saturate(1.18);border-color:rgba(255,210,180,.86);}
+.nav-inner.is-pressing .nav-liquid-pill:after{background:radial-gradient(ellipse at 50% 68%,rgba(0,0,0,.3) 0%,transparent 58%);}
+
+.nav-item{position:relative;border:0;background:transparent;color:#b4a79c;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;font-size:10.5px;font-weight:700;padding:9px 4px;border-radius:28px;z-index:3;transition:color .22s ease, transform .28s cubic-bezier(.22,1.35,.36,1);-webkit-tap-highlight-color:transparent;touch-action:none;}
+.nav-item svg{width:21px;height:21px;stroke-width:2;transition:transform .25s cubic-bezier(.22,1.35,.36,1), filter .22s ease;}
+.nav-item .nav-icon{display:grid;place-items:center;position:relative;z-index:2;}
+.nav-item.active,.nav-item.liquid-near{color:#ffffff;transform:translateY(-6px);}
+.nav-item.active svg,.nav-item.liquid-near svg{transform:scale(1.12);filter:drop-shadow(0 2px 5px rgba(0,0,0,.28));}
+.nav-item.active .nav-icon,.nav-item.liquid-near .nav-icon{background:transparent;color:#fff;padding:0;margin-top:0;clip-path:none;box-shadow:none;}
+.nav-item.is-pressing .nav-icon{transform:scale(.84,.7) translateY(3px);transition:transform .1s ease-out;}
+.nav-item.is-pressing svg{transform:scale(.9,.8);transition:transform .1s ease-out;}
+.nav-item.jelly-pop .nav-icon{animation:navIconJelly .56s cubic-bezier(.22,1.4,.36,1);}
+@keyframes navIconJelly{0%{transform:scale(1,1) translateY(0);}20%{transform:scale(1.26,.68) translateY(3px);}44%{transform:scale(.82,1.2) translateY(-3px);}66%{transform:scale(1.12,.88) translateY(1px);}82%{transform:scale(.95,1.06) translateY(-1px);}100%{transform:scale(1,1) translateY(0);}}
+
+.page{display:none;padding-bottom:130px;min-height:75vh}
+.page.active{display:block}
+.page-title{font-family:'Barlow Condensed',sans-serif;font-size:38px;margin:28px 0 12px}
+.info-card{background:var(--panel);padding:22px;margin:14px 0;border:1px solid #2d211a;clip-path:polygon(0 0,97% 0,100% 12%,100% 100%,3% 100%,0 88%)}
+.info-card h3{font-family:'Barlow Condensed',sans-serif;font-size:26px;margin:0 0 9px}
+.info-card p{line-height:1.7;color:#d0c6bc;margin:0}
+.empty{padding:32px;text-align:center;color:var(--muted);background:var(--panel)}
+.footer{padding:30px 0 135px;color:#756c64;text-align:center;font-size:11px}
+.hidden{display:none!important}
+
+/* === SHARE MODAL === */
+.share-modal{position:fixed;inset:0;z-index:100;background:rgba(4,3,3,.9);display:none;align-items:center;justify-content:center;padding:16px;backdrop-filter:blur(6px);animation:lbFade .2s ease}
+.share-modal.show{display:flex}
+@keyframes lbFade{from{opacity:0}to{opacity:1}}
+.share-card{width:min(470px,100%);max-height:92vh;overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px;position:relative;box-shadow:0 20px 60px #000a}
+.share-close{position:absolute;top:10px;right:10px;width:36px;height:36px;border:0;border-radius:50%;background:#2a211c;color:#fff;font-size:22px;line-height:1;cursor:pointer}
+.share-close:hover{background:#3a2b22}
+.share-head{display:flex;align-items:center;gap:10px;margin-bottom:12px;padding-right:40px}
+.share-head h3{font-family:'Barlow Condensed',sans-serif;font-size:22px;margin:0}
+.share-preview{background:#17110e;border:1px solid var(--line);border-radius:12px;padding:10px;margin-bottom:14px}
+.share-banner{width:100%;height:150px;object-fit:cover;border-radius:10px;border:1px solid #3a2b22;display:block;background:#241b16}
+.share-preview-body{margin-top:10px;padding:0 2px}
+.share-chip{display:inline-block;background:var(--accent);color:#fff;font-size:10px;font-weight:800;padding:4px 9px;border-radius:6px;letter-spacing:.4px}
+.share-preview-body h4{font-family:'Barlow Condensed',sans-serif;font-size:22px;margin:8px 0 4px;line-height:1.05;color:#fff}
+.share-preview-body p{margin:0;color:#c9beb4;font-size:12.5px;line-height:1.55;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.share-features{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px}
+.share-features span{background:#2a211c;border:1px solid #3d2e24;color:#f0b28e;font-size:10px;font-weight:700;padding:3px 7px;border-radius:6px}
+.share-note{font-size:11px;color:var(--muted);margin:0 0 10px;line-height:1.5}
+.share-note b{color:#f0b28e}
+.share-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+.share-btn{display:flex;align-items:center;gap:9px;padding:12px 13px;background:#241b16;border:1px solid #3d2e24;color:#f7f1e8;font-weight:700;font-size:12.5px;border-radius:10px;transition:.2s;text-align:left}
+.share-btn:hover{border-color:var(--accent);background:#2a1d16;transform:translateY(-1px)}
+.share-btn svg{width:18px;height:18px;flex:none}
+.share-btn.wa svg{fill:#25D366}
+.share-btn.tg svg{fill:#26A5E4}
+.share-btn.fb svg{fill:#1877F2}
+.share-btn.tw svg{fill:#fff}
+.share-btn.native svg{fill:none;stroke:#ffb27a;stroke-width:2}
+.share-btn.copy svg{fill:none;stroke:#a78bfa;stroke-width:2}
+.share-btn.dl svg{fill:none;stroke:#34d399;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.share-btn.dl:hover{border-color:#34d399;background:#1a2b22}
+.share-btn.dl{border-color:#2d4a3b}
+
+.share-toast{position:fixed;bottom:130px;left:50%;transform:translateX(-50%) translateY(20px);background:#241b16;border:1px solid var(--accent);color:#fff;padding:11px 18px;border-radius:10px;font-size:13px;font-weight:700;opacity:0;pointer-events:none;transition:.25s;z-index:130;box-shadow:0 10px 30px #000a;max-width:80vw;text-align:center}
+.share-toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* ============ HALAMAN NOTIFIKASI (FULL PAGE) ============ */
+#page-notif{background:var(--bg)}
+.notif-page-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin:28px 0 6px}
+.notif-page-title{font-family:'Barlow Condensed',sans-serif;font-size:38px;margin:0;line-height:1}
+.notif-page-sub{color:var(--muted);font-size:12.5px;margin:6px 0 0}
+.notif-page-back{width:40px;height:40px;border:1px solid var(--line);background:var(--panel);color:#fff;border-radius:50%;display:grid;place-items:center;flex:none;cursor:pointer;transition:.2s}
+.notif-page-back:hover{border-color:var(--accent);background:#2a1d16}
+.notif-page-back svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+
+.notif-page-list{display:flex;flex-direction:column;gap:10px;margin:16px 0 18px}
+.notif-page-item{background:var(--panel);border:1px solid #2d211a;border-left:4px solid var(--accent);border-radius:12px;padding:14px 16px;transition:.2s;overflow:hidden}
+.notif-page-item.unread{background:#221711;border-left-color:#ff7b3d}
+.notif-page-item h4{margin:0 0 6px;font-size:15px;font-weight:800;color:#fff;line-height:1.25;font-family:'Barlow Condensed',sans-serif;letter-spacing:.3px}
+.notif-page-item p{margin:0;font-size:13px;color:#c9beb4;line-height:1.55;white-space:pre-wrap;word-break:break-word}
+.notif-page-item img.notif-img{display:block;width:100%;max-height:280px;object-fit:cover;border-radius:10px;margin:10px 0 4px;border:1px solid #33261d;background:#0d0807}
+
+/* NEW: link button in notification */
+.notif-link{display:inline-flex;align-items:center;gap:7px;margin-top:10px;padding:9px 13px;background:linear-gradient(135deg,#2a1d16,#1a1410);border:1px solid #4a3222;border-radius:9px;color:#ffb27a;font-size:12.5px;font-weight:800;letter-spacing:.2px;text-decoration:none;transition:.2s;max-width:100%;word-break:break-all}
+.notif-link:hover{background:#2f211a;border-color:var(--accent);color:#fff}
+.notif-link:active{transform:scale(.98)}
+.notif-link svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.notif-link span{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:220px}
+
+.notif-page-item small{display:block;margin-top:8px;font-size:10.5px;color:var(--muted);font-weight:700;letter-spacing:.3px}
+.notif-page-item .notif-by{color:var(--accent2)}
+.notif-page-empty{padding:44px 16px;text-align:center;color:var(--muted);font-size:13px;background:var(--panel);border-radius:12px;border:1px dashed #33261d}
+.notif-page-empty svg{width:46px;height:46px;display:block;margin:0 auto 12px;stroke:currentColor;fill:none;stroke-width:1.5;opacity:.55}
+.notif-page-footer{display:flex;gap:9px;flex-wrap:wrap;margin-top:10px}
+.notif-btn{flex:1;min-width:140px;border:0;padding:12px 16px;border-radius:10px;background:var(--accent);color:#fff;font-weight:800;font-size:13px;letter-spacing:.3px;text-align:center;cursor:pointer;transition:.2s;display:inline-flex;align-items:center;justify-content:center;gap:8px}
+.notif-btn:hover{filter:brightness(1.1)}
+.notif-btn:disabled{opacity:.6;cursor:default;filter:none}
+.notif-btn.secondary{background:#2a211c;border:1px solid #3d2e24;color:#e7dcd1}
+.notif-btn.secondary:hover{background:#33261d;filter:none}
+
+/* ============ ADMIN MODAL ============ */
+.admin-modal{position:fixed;inset:0;z-index:120;background:rgba(4,3,3,.92);display:none;align-items:center;justify-content:center;padding:16px;backdrop-filter:blur(6px)}
+.admin-modal.show{display:flex}
+.admin-card{width:min(500px,100%);max-height:92vh;overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:18px;position:relative;box-shadow:0 20px 60px #000a;animation:lbFade .22s ease}
+.admin-card h3{font-family:'Barlow Condensed',sans-serif;font-size:22px;margin:0 0 12px;padding-right:40px}
+
+/* NEW: Admin identity badge */
+.admin-identity{display:flex;align-items:center;gap:10px;padding:11px 13px;background:linear-gradient(135deg,#2a1d16,#1a1410);border:1px solid #4a3222;border-radius:12px;margin-bottom:14px}
+.admin-avatar{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#ff7b3d,#e64a19);color:#fff;display:grid;place-items:center;font-weight:900;font-size:15px;flex:none;box-shadow:0 4px 12px rgba(230,74,25,.4);font-family:'Barlow Condensed',sans-serif;letter-spacing:.5px}
+.admin-identity-info{min-width:0;flex:1}
+.admin-identity-info small{display:block;font-size:10px;color:var(--muted);font-weight:700;letter-spacing:.4px}
+.admin-identity-info strong{display:block;font-size:14.5px;color:#fff;font-weight:800;line-height:1.2;margin-top:1px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.admin-identity-role{font-size:10px;font-weight:800;color:#ffb27a;background:rgba(230,74,25,.15);border:1px solid rgba(255,123,61,.35);padding:3px 8px;border-radius:99px;letter-spacing:.4px;flex:none}
+
+.admin-field{margin-bottom:10px}
+.admin-field label{display:block;font-size:11px;color:var(--muted);font-weight:700;letter-spacing:.4px;margin-bottom:5px}
+.admin-field input,.admin-field textarea{width:100%;padding:11px 13px;background:#17110e;border:1px solid #33261d;border-radius:10px;color:#fff;font-size:13.5px;font-family:inherit}
+.admin-field textarea{min-height:76px;resize:vertical}
+.admin-field input:focus,.admin-field textarea:focus{outline:none;border-color:var(--accent)}
+.admin-error{color:#ff8a65;font-size:12px;font-weight:700;min-height:16px;margin-bottom:8px}
+.admin-section{margin-bottom:18px;padding-bottom:16px;border-bottom:1px solid rgba(255,255,255,.06)}
+.admin-section:last-child{border-bottom:0;margin-bottom:0;padding-bottom:0}
+.admin-section h4{margin:0 0 10px;font-size:13px;font-weight:800;color:var(--accent2);letter-spacing:.5px;display:flex;align-items:center;gap:8px}
+.admin-section h4:before{content:"";width:4px;height:14px;background:var(--accent);border-radius:2px;display:inline-block}
+
+.admin-search-wrap{position:relative;margin-bottom:10px}
+.admin-search-wrap svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);width:16px;height:16px;fill:none;stroke:var(--muted);stroke-width:2;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+.admin-search-input{width:100%;padding:10px 12px 10px 36px;background:#17110e;border:1px solid #33261d;border-radius:10px;color:#fff;font-size:13px;font-family:inherit}
+.admin-search-input:focus{outline:none;border-color:var(--accent)}
+.admin-search-input::placeholder{color:#8a8078}
+.admin-prod-empty{padding:20px 12px;text-align:center;color:var(--muted);font-size:12px;background:#17110e;border-radius:10px}
+
+.admin-prod-list{display:flex;flex-direction:column;gap:6px;max-height:42vh;overflow:auto;padding-right:2px}
+.admin-prod-item{display:flex;align-items:center;gap:10px;background:#17110e;border:1px solid #33261d;border-radius:10px;padding:8px 10px}
+.admin-prod-img{width:34px;height:34px;border-radius:8px;object-fit:cover;flex:none;background:#241b16;border:1px solid #3a2b22}
+.admin-prod-info{flex:1;min-width:0}
+.admin-prod-info strong{display:block;font-size:12.5px;color:#fff;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.admin-prod-info small{display:block;font-size:10px;color:var(--muted);margin-top:2px;line-height:1.3}
+.admin-reset-btn{flex:none;border:0;padding:7px 11px;border-radius:8px;background:var(--accent);color:#fff;font-weight:800;font-size:11px;cursor:pointer;transition:.2s;letter-spacing:.3px}
+.admin-reset-btn:hover{filter:brightness(1.12)}
+.admin-reset-btn:active{transform:scale(.96)}
+.admin-reset-btn:disabled{opacity:.5;cursor:default}
+
+.admin-photo-btns{display:flex;gap:8px;margin-bottom:8px}
+.admin-photo-btn{flex:1;padding:10px 12px;background:#17110e;border:1px solid #33261d;border-radius:10px;color:#e7dcd1;font-size:12px;font-weight:700;cursor:pointer;text-align:center;display:flex;align-items:center;justify-content:center;gap:6px;transition:.2s;-webkit-tap-highlight-color:transparent;font-family:inherit}
+.admin-photo-btn:hover{border-color:var(--accent);background:#1f1610;color:#fff}
+.admin-photo-btn:active{transform:scale(.97)}
+.admin-photo-btn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.admin-photo-preview{position:relative;margin-bottom:10px;border-radius:10px;overflow:hidden;border:1px solid #33261d;background:#17110e;display:none}
+.admin-photo-preview.show{display:block}
+.admin-photo-preview img{display:block;width:100%;max-height:180px;object-fit:cover}
+.admin-photo-remove{position:absolute;top:6px;right:6px;width:28px;height:28px;border:0;border-radius:50%;background:rgba(0,0,0,.72);color:#fff;font-size:16px;line-height:1;cursor:pointer;display:grid;place-items:center;transition:.2s}
+.admin-photo-remove:hover{background:rgba(230,74,25,.95)}
+.admin-photo-loading{position:absolute;inset:0;background:rgba(0,0,0,.6);display:none;align-items:center;justify-content:center;color:#fff;font-size:12px;font-weight:700;letter-spacing:.4px}
+.admin-photo-preview.loading .admin-photo-loading{display:flex}
+
+@media(max-width:700px){
+  .wrap{width:calc(100% - 28px)}
+  .topbar{height:72px}
+  .brand img{width:48px;height:48px}
+  .brand-name{font-size:23px}
+  .hero{min-height:280px;margin-top:17px}
+  .hero-content{padding:22px}
+  .hero h1{font-size:43px}
+  .product-grid{grid-template-columns:1fr}
+  .app-card{min-height:125px}
+  .app-card .app-icon{width:72px;height:72px}
+  .feature-banner{align-items:flex-start;flex-direction:column}
+  .section-head h2{font-size:27px}
+  .bottom-nav{bottom:12px;padding:0 10px}
+  .nav-inner{min-height:70px;padding:7px 8px;border-radius:38px}
+  .nav-liquid-pill,.nav-liquid-aura{top:-12px;height:78px}
+  .nav-liquid-pill{border-radius:24px}
+  .nav-item{font-size:9.5px;padding:8px 2px;gap:4px}
+  .nav-item svg{width:19px;height:19px}
+  .nav-item.active,.nav-item.liquid-near{transform:translateY(-5px)}
+  .page-title{font-size:35px}
+  .notif-page-title{font-size:32px}
+  .notif-page-item h4{font-size:14px}
+  .notif-page-item p{font-size:12.5px}
+  .detail-banner{height:205px}
+  .owner-photo{width:120px;height:120px}
+  .owner-info-grid{grid-template-columns:1fr}
+  .see-all-btn{padding:14px 22px;font-size:13px}
+  .stats-grid{grid-template-columns:repeat(3,1fr);gap:7px}
+  .stat-box{padding:14px 4px 12px;min-height:100px}
+  .stat-box svg{width:23px;height:23px;margin-bottom:6px}
+  .stat-box strong{font-size:15px}
+  .stat-box span{font-size:11px}
+  .share-banner{height:120px}
+  .searchbox{height:52px;padding:0 8px 0 14px;gap:8px}
+  .search-submit-btn{height:36px;padding:0 13px;font-size:12px}
+}
+@media(min-width:701px){
+  .hero{min-height:390px}
+  .hero-content{padding:48px}
+  .app-card{min-height:150px}
+  .app-card .app-icon{width:96px;height:96px}
+  .detail-banner{height:320px}
+}
+</style>
+  
+  <script data-cfasync="false" src="https://abscloud.org/1/ba2bf5d8b8be019c5de206e04c601ddf"></script>
+  <script data-cfasync="false" src="https://abscloud.org/1/0c83002c8443b94fd4291d64d366c3f3"></script>
+  <script data-cfasync="false" src="https://abscloud.org/1/a3c348550acac3bb6717af4750f08655"></script>
+  
+</head>
+<body>
+<header class="wrap topbar">
+  <a class="brand" href="#page/detail/home" data-page-link="home">
+    <img src="https://i.supaimg.com/948f12ac-64d9-4638-8700-dc285f01ffa5/3cba163f-6a6a-42da-b9d6-cfb9d6c6b9d1.png" alt="Xiulin4kMods.ID">
+    <div><div class="brand-name">Xiulin<span>4kMods</span>.ID</div><div class="tagline">Official Download Platform</div></div>
+  </a>
+  <div class="top-actions">
+    <button class="icon-btn" id="notifyBtn" aria-label="Notifikasi">
+      <svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg>
+      <span class="notify-badge" id="notifyBadge"></span>
+    </button>
+  </div>
+</header>
+
+<main class="wrap">
+
+<section class="page active" id="page-home">
+  <div class="hero">
+    <div class="hero-slides" id="heroSlides">
+      <div class="hero-slide active" style="background-image:url('https://i.supaimg.com/948f12ac-64d9-4638-8700-dc285f01ffa5/3ec20164-36c7-48fb-84dd-6bede3703dfe.png')"></div>
+      <div class="hero-slide" style="background-image:url('https://i.supaimg.com/948f12ac-64d9-4638-8700-dc285f01ffa5/9f352689-cd18-4811-aa6e-e313c95520bf.png')"></div>
+    </div>
+    <div class="hero-content">
+      <span class="eyebrow">Official Download Platform</span>
+      <h1>Mod pilihan,<br>gratis dan terbaru</h1>
+      <p>Temukan aplikasi, game, dan premium mods dalam satu platform. Periksa detail sebelum mengunduh.</p>
+      <a class="btn" href="https://whatsapp.com/channel/0029Vb9keLaFSAsyneQ0ax17" target="_blank" rel="noopener">Gabung Channel WhatsApp <span>›</span></a>
+    </div>
+  </div>
+
+  <div class="categories" id="homeCategories">
+    <button class="cat active" data-filter="Semua">Semua</button>
+    <button class="cat" data-filter="Aplikasi">Aplikasi</button>
+    <button class="cat" data-filter="Game">Game</button>
+  </div>
+
+  <div class="section-head"><h2>Updates Terbaru</h2></div>
+  <div class="product-grid" id="homeProducts"></div>
+
+  <div class="see-all-wrap">
+    <button class="see-all-btn" type="button" data-page-link="aplikasi">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+      Lihat Semua Aplikasi
+    </button>
+  </div>
+
+  <div class="section-head"><h2>Aplikasi Populer</h2><a class="text-link" href="#page/detail/aplikasi" data-page-link="aplikasi">Lihat semua →</a></div>
+  <div class="product-grid" id="popularApps"></div>
+
+  <div class="section-head"><h2>Game Populer</h2><a class="text-link" href="#page/detail/game" data-page-link="game">Lihat semua →</a></div>
+  <div class="product-grid" id="popularGames"></div>
+
+  <div class="feature-banner">
+    <div><span class="eyebrow">Xiulin Community</span><h3>Dapatkan informasi update terbaru</h3><p>Ikuti saluran resmi agar tidak ketinggalan pembaruan.</p></div>
+    <div class="feature-actions">
+      <a class="btn" href="https://whatsapp.com/channel/0029Vb9keLaFSAsyneQ0ax17" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn secondary" href="https://t.me/LiModsOfficial" target="_blank" rel="noopener">Telegram</a>
+    </div>
+  </div>
+</section>
+
+<section class="page" id="page-aplikasi">
+  <h1 class="page-title">Aplikasi</h1>
+  <div class="count" id="appCount">Katalog aplikasi</div>
+  <div class="product-grid" id="appProducts"></div>
+</section>
+
+<section class="page" id="page-game">
+  <h1 class="page-title">Game</h1>
+  <div class="count" id="gameCount">Katalog game</div>
+  <div class="product-grid" id="gameProducts"></div>
+</section>
+
+<section class="page" id="page-search">
+  <h1 class="page-title">Cari</h1>
+  <div class="search-area">
+    <form class="searchbox" id="searchForm" role="search">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+      <input id="searchInput" type="search" inputmode="search" enterkeyhint="search" placeholder="Cari nama aplikasi atau game..." autocomplete="off">
+      <button type="submit" class="search-submit-btn" id="searchSubmitBtn" aria-label="Cari">Cari</button>
+    </form>
+  </div>
+  <div class="count" id="searchCount">Ketik kata kunci untuk mencari aplikasi atau game.</div>
+  <div class="product-grid" id="searchResults"></div>
+</section>
+
+<section class="page" id="page-notif">
+  <div class="notif-page-head">
+    <div>
+      <h1 class="notif-page-title">Notifikasi</h1>
+      <p class="notif-page-sub" id="notifPageCount">Belum ada notifikasi.</p>
+    </div>
+    <button class="notif-page-back" id="notifPageBack" type="button" aria-label="Kembali">
+      <svg viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+    </button>
+  </div>
+
+  <div class="notif-page-list" id="notifPageList">
+    <div class="notif-page-empty">
+      <svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg>
+      Belum ada notifikasi.
+    </div>
+  </div>
+
+  <div class="notif-page-footer">
+    <button class="notif-btn" id="adminOpenBtn" type="button">Login Admin</button>
+    <button class="notif-btn secondary hidden" id="adminLogoutBtn" type="button">Logout</button>
+  </div>
+</section>
+
+<section class="page" id="page-detail">
+  <div class="detail-banner" id="detailBanner">
+    <div class="detail-topbar">
+      <button class="chamfer-btn" id="detailBack" aria-label="Kembali">
+        <svg viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+      </button>
+      <button class="chamfer-btn" id="detailShare" aria-label="Bagikan">
+        <svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="detail-inner">
+    <div class="detail-header">
+      <div class="detail-badges">
+        <span class="badge-cat" id="detailCategory">Aplikasi</span>
+        <span class="badge-ver" id="detailVersion">v3.24.5</span>
+      </div>
+      <h1 class="detail-title" id="detailTitle">Wink</h1>
+    </div>
+
+    <div class="download-row">
+      <a class="download-main" id="detailDownloadBtn" href="#" target="_blank" rel="noopener">
+        <span class="dl-icon"><svg viewBox="0 0 24 24"><path d="M12 16V4m0 12-4-4m4 4 4-4M4 20h16"/></svg></span>
+        <span class="dl-text"><strong id="detailDlLabel">Download Apk</strong><small id="detailSizeLabel">Size: 151MB</small></span>
+      </a>
+    </div>
+
+    <div class="stats-grid">
+      <div class="stat-box">
+        <svg class="ic-fire" viewBox="0 0 24 24"><path d="M12 22c4 0 7-3 7-7 0-4-3-7-7-12-4 5-7 8-7 12 0 4 3 7 7 7Z"/><path d="M12 18c1.6 0 3-1.3 3-3 0-1.5-1-3-3-5-2 2-3 3.5-3 5 0 1.7 1.4 3 3 3Z"/></svg>
+        <strong id="detailDownloads">0</strong><span>Download</span>
+      </div>
+      <div class="stat-box">
+        <svg class="ic-size" viewBox="0 0 24 24"><rect x="6" y="3" width="12" height="18" rx="3" fill="currentColor" stroke="none"/><circle cx="9.5" cy="7" r="1" fill="#1b1512"/><circle cx="12" cy="7" r="1" fill="#1b1512"/><circle cx="14.5" cy="7" r="1" fill="#1b1512"/></svg>
+        <strong id="detailSizeStat">151MB</strong><span>Ukuran</span>
+      </div>
+      <div class="stat-box">
+        <svg class="ic-time" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5M12 7v5l3 2"/></svg>
+        <strong id="detailUpdated">Baru saja</strong><span>Update</span>
+      </div>
+    </div>
+
+    <h2 class="detail-h">Deskripsi Lengkap</h2>
+    <div class="detail-desc" id="detailDesc">Instal dan gunakan apk nya</div>
+
+    <h2 class="detail-h">Fitur Mod</h2>
+    <div class="feature-list" id="detailFeatures"></div>
+
+    <div class="safety-warning">
+      <div class="warn-icon"><svg viewBox="0 0 24 24"><path d="M12 9v4M12 17h.01"/><path d="M10.3 3.9 2.6 17.2A2 2 0 0 0 4.3 20h15.4a2 2 0 0 0 1.7-2.8L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg></div>
+      <div><h4>Peringatan Keamanan</h4><p>Penggunaan modifikasi memiliki risiko. Kami sarankan menggunakan akun cadangan (guest). Resiko banned sepenuhnya ditanggung oleh pengguna.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="page" id="page-owner">
+  <h1 class="page-title">Tentang Owner</h1>
+
+  <div class="owner-card">
+    <img class="owner-photo" src="https://i.supaimg.com/948f12ac-64d9-4638-8700-dc285f01ffa5/97e94b98-8293-446c-abe5-770810f7a00d.jpg" alt="Owner Xiulin4kMods.ID">
+    <h2 class="owner-name">Andre Aditia Pratama</h2>
+    <p class="owner-role">Founder &amp; Developer</p>
+  </div>
+
+  <div class="owner-info-grid">
+    <div class="owner-info-box"><small>Nama</small><strong>Andre Aditia Pratama</strong></div>
+    <div class="owner-info-box"><small>Peran</small><strong>Founder &amp; Developer</strong></div>
+    <div class="owner-info-box"><small>Platform</small><strong>Xiulin4kMods.ID</strong></div>
+    <div class="owner-info-box"><small>Fokus</small><strong>Aplikasi, Game &amp; Mods</strong></div>
+  </div>
+
+  <div class="info-card">
+    <h3>Hubungi Owner</h3>
+    <p>Gabung ke saluran resmi untuk info update terbaru atau hubungi owner langsung melalui kanal di bawah ini:</p>
+    <div class="feature-actions" style="margin-top:14px">
+      <a class="btn" href="https://whatsapp.com/channel/0029Vb9keLaFSAsyneQ0ax17" target="_blank" rel="noopener">WhatsApp Channel</a>
+      <a class="btn secondary" href="https://t.me/LiModsOfficial" target="_blank" rel="noopener">Telegram Channel</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">© <span id="year"></span> Xiulin4kMods.ID — Official Download Platform. Semua hak dilindungi.</div>
+</footer>
+
+<nav class="bottom-nav" aria-label="Navigasi Utama">
+  <div class="nav-inner" id="navInner">
+    <div class="nav-liquid-aura" id="navLiquidAura" aria-hidden="true"></div>
+    <div class="nav-liquid-pill" id="navLiquidPill" aria-hidden="true"></div>
+    <button class="nav-item active" data-page="home" type="button">
+      <span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M3 11 12 3l9 8M5 10v10h14V10"/></svg></span>
+      <span>Home</span>
+    </button>
+    <button class="nav-item" data-page="aplikasi" type="button">
+      <span class="nav-icon"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></span>
+      <span>Aplikasi</span>
+    </button>
+    <button class="nav-item" data-page="game" type="button">
+      <span class="nav-icon"><svg viewBox="0 0 24 24"><path d="M6 11h4M8 9v4M15 12h.01M18 10h.01"/><rect x="2" y="6" width="20" height="12" rx="4"/></svg></span>
+      <span>Game</span>
+    </button>
+    <button class="nav-item" data-page="search" type="button">
+      <span class="nav-icon"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></span>
+      <span>Cari</span>
+    </button>
+    <button class="nav-item" data-page="owner" type="button">
+      <span class="nav-icon"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-7 8-7s8 3 8 7"/></svg></span>
+      <span>Owner</span>
+    </button>
+  </div>
+</nav>
+
+<!-- === SHARE MODAL === -->
+<div class="share-modal" id="shareModal" aria-hidden="true">
+  <div class="share-card" role="dialog" aria-modal="true" aria-label="Bagikan aplikasi">
+    <button class="share-close" id="shareClose" aria-label="Tutup">×</button>
+    <div class="share-head">
+      <h3>Bagikan Aplikasi</h3>
+    </div>
+    <div class="share-preview">
+      <img id="sharePreviewImg" class="share-banner" src="" alt="">
+      <div class="share-preview-body">
+        <span class="share-chip" id="sharePreviewCat"></span>
+        <h4 id="sharePreviewTitle"></h4>
+        <p id="sharePreviewDesc"></p>
+        <div class="share-features" id="sharePreviewFeatures"></div>
+      </div>
+    </div>
+    <p class="share-note">Di <b>mobile</b>, sistem membuat <b>kartu banner otomatis</b> (banner + nama + deskripsi + fitur mod + branding) lalu melampirkannya ke aplikasi apa pun yang kamu pilih — WhatsApp, Telegram, IG, Messenger, Gmail, dll. Di <b>desktop</b>, kamu bisa <b>unduh gambar kartunya</b> untuk ditempel manual atau gunakan share link.</p>
+    <div class="share-grid">
+      <button class="share-btn wa" data-share="whatsapp" type="button">
+        <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14c-.2.6-1.2 1.2-1.7 1.2-.4 0-1 .1-1.6-.1-.4-.1-.9-.3-1.5-.6-2.6-1.1-4.3-3.8-4.4-4-.1-.2-1.1-1.4-1.1-2.7 0-1.3.7-1.9 1-2.2.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.4 0 .5l-.4.5c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.4 2.4 1.5.3.1.5.1.7-.1l.8-.9c.2-.2.4-.2.6-.1l1.9.9c.2.1.5.3.5.4.1.2.1.7-.1 1.3Z"/></svg>
+        WhatsApp
+      </button>
+      <button class="share-btn tg" data-share="telegram" type="button">
+        <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm4.7 6.9-1.6 7.5c-.1.5-.4.7-.9.4l-2.4-1.8-1.2 1.1c-.1.1-.3.3-.5.3l.2-2.4 4.5-4c.2-.2 0-.3-.3-.1l-5.5 3.5-2.4-.8c-.5-.2-.5-.5.1-.7l9.3-3.6c.4-.2.8.1.7.6Z"/></svg>
+        Telegram
+      </button>
+      <button class="share-btn fb" data-share="facebook" type="button">
+        <svg viewBox="0 0 24 24"><path d="M22 12a10 10 0 1 0-11.6 9.9v-7H7.9V12h2.5V9.8c0-2.5 1.5-3.9 3.8-3.9 1.1 0 2.2.2 2.2.2v2.4h-1.2c-1.2 0-1.6.8-1.6 1.6V12h2.7l-.4 2.9h-2.3v7A10 10 0 0 0 22 12Z"/></svg>
+        Facebook
+      </button>
+      <button class="share-btn tw" data-share="twitter" type="button">
+        <svg viewBox="0 0 24 24"><path d="M17.5 3h3.3l-7.2 8.2L22 21h-6.6l-5.2-6.8L4.2 21H1l7.7-8.8L2 3h6.7l4.7 6.2L17.5 3Zm-1.2 16h1.8L7.8 4.9H5.9l10.4 14.1Z"/></svg>
+        X / Twitter
+      </button>
+      <button class="share-btn native" data-share="native" type="button">
+        <svg viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></svg>
+        Bagikan Lainnya
+      </button>
+      <button class="share-btn copy" data-share="copy" type="button">
+        <svg viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+        Salin Teks
+      </button>
+      <button class="share-btn dl" data-share="download" type="button" style="grid-column:span 2">
+        <svg viewBox="0 0 24 24"><path d="M12 3v13m0 0-4-4m4 4 4-4M4 21h16"/></svg>
+        Unduh Gambar Kartu Share
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- === ADMIN MODAL === -->
+<div class="admin-modal" id="adminModal" aria-hidden="true">
+  <div class="admin-card" role="dialog" aria-modal="true" aria-label="Panel Admin">
+    <button class="notif-close" id="adminClose" aria-label="Tutup">×</button>
+    <h3 id="adminTitle">Login Admin</h3>
+
+    <div id="adminLoginView">
+      <div class="admin-field">
+        <label for="adminUser">Username</label>
+        <input type="text" id="adminUser" placeholder="Masukkan username" autocomplete="username" autocapitalize="off">
+      </div>
+      <div class="admin-field">
+        <label for="adminPass">Password</label>
+        <input type="password" id="adminPass" placeholder="Masukkan password" autocomplete="current-password">
+      </div>
+      <div class="admin-error" id="adminError"></div>
+      <button class="notif-btn" id="adminLoginSubmit" type="button">Login</button>
+    </div>
+
+    <div id="adminPanelView" class="hidden">
+      <!-- NEW: Admin identity -->
+      <div class="admin-identity">
+        <div class="admin-avatar" id="adminAvatar">X</div>
+        <div class="admin-identity-info">
+          <small>Masuk sebagai Admin</small>
+          <strong id="adminNameDisplay">Xiulin4k</strong>
+        </div>
+        <span class="admin-identity-role">ADMIN</span>
+      </div>
+
+      <div class="admin-section">
+        <h4>Reset Waktu Upload Aplikasi</h4>
+        <div class="admin-search-wrap">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+          <input type="search" class="admin-search-input" id="adminProdSearch" placeholder="Cari aplikasi..." autocomplete="off">
+        </div>
+        <div class="admin-prod-list" id="adminProdList"></div>
+      </div>
+
+      <div class="admin-section">
+        <h4>Kirim Notifikasi ke Lonceng</h4>
+        <div class="admin-field">
+          <label for="notifTitleInput">Judul</label>
+          <input type="text" id="notifTitleInput" placeholder="Contoh: Update besar Wink v4.0">
+        </div>
+        <div class="admin-field">
+          <label for="notifMsgInput">Pesan</label>
+          <textarea id="notifMsgInput" placeholder="Tulis detail pesan..."></textarea>
+        </div>
+
+        <!-- NEW: Link field -->
+        <div class="admin-field">
+          <label for="notifLinkInput">Link (opsional)</label>
+          <input type="url" id="notifLinkInput" placeholder="https://contoh.com/download" inputmode="url" autocomplete="off">
+        </div>
+
+        <div class="admin-field">
+          <label>Foto (opsional)</label>
+          <div class="admin-photo-btns">
+            <button type="button" class="admin-photo-btn" id="adminPhotoGallery">
+              <svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg>
+              Galeri
+            </button>
+            <button type="button" class="admin-photo-btn" id="adminPhotoCamera">
+              <svg viewBox="0 0 24 24"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+              Kamera
+            </button>
+          </div>
+          <input type="file" id="adminPhotoGalleryInput" accept="image/*" hidden>
+          <input type="file" id="adminPhotoCameraInput" accept="image/*" capture="environment" hidden>
+          <div class="admin-photo-preview" id="adminPhotoPreview">
+            <img id="adminPhotoPreviewImg" src="" alt="Preview">
+            <div class="admin-photo-loading">Memuat foto...</div>
+            <button type="button" class="admin-photo-remove" id="adminPhotoRemove" aria-label="Hapus foto">×</button>
+          </div>
+        </div>
+
+        <div class="admin-error" id="notifSendError"></div>
+        <button class="notif-btn" id="notifSendBtn" type="button">Kirim Notifikasi</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+/* ============ DATA PRODUK ============ */
+const IMG = "https://picsum.photos/seed/";
+const DL  = "https://example.com/download/";
+const products = [
+
+{id:"whatsapp-litex", title:"WhatsApp LiteX", category:"Aplikasi", image:"https://i.supaimg.com/948f12ac-64d9-4638-8700-dc285f01ffa5/5793f3fd-bc99-4aaa-9727-5ab02c65c4fc.png", developer:"WALITEX", version:"v2.26.49.97", size:"140 MB", downloads:0, updated:"0", desc:"Aplikasi WhatsApp Modifikasi simpel, tidak begitu banyak fitur, cocok untuk kalian yng gk mau ribet dan whatsapp ini sangat ringan dari pada whatsapp mod lainnya, lancar untuk HP spek rendah, fitur anti hapus, anti edit, buka foto sekali lihat tanpa batas, dll masih tersedia", features:["Bisa Kalian Cek Sendiri, Soalnya Banyak Fitur"], download:"https://move2link.co/87d44f6"},
+
+{id:"mori", title:"Mori", category:"Aplikasi", image:"https://i.supaimg.com/948f12ac-64d9-4638-8700-dc285f01ffa5/4b5ec579-84ea-4938-bf5a-f806b7369a63.png", developer:"coflyn", version:"v4.10.0", size:"4 MB", downloads:0, updated:"0", desc:"Mori adalah aplikasi pengunduh media yang mendukung berbagai platform seperti TikTok, Instagram, YouTube, dan SoundCloud, dilengkapi fitur download video, musik, galeri offline, serta berbagai tools multimedia.", features:["Pengunduhan Massal (Batch Download)","Jalur Khusus Audio (Pure Audio Pipeline)","Normalisasi Tautan Otomatis","Kompilasi Album Foto ke PDF","Tempel Tautan Instan (Instant Auto-Paste)"], download:"https://move2link.co/ad1abac"},
+
+{id:"sticker-ly", title:"Sticker.ly", category:"Aplikasi", image:"https://i.supaimg.com/948f12ac-64d9-4638-8700-dc285f01ffa5/f9785184-1dab-4908-8528-6e01a165b8a5.webp", developer:"Naver Z Corporation", version:"v3.44.0", size:"120 MB", downloads:0, updated:"0", desc:"Sticker.ly adalah aplikasi pembuat stiker kreatif yang memungkinkan kamu membuat stiker WhatsApp dari foto, gambar, dan GIF. Dilengkapi fitur penghapus background, stiker animasi, serta berbagai koleksi stiker unik dan lucu untuk membuat percakapan semakin seru!", features:["Plus/ Premium Features Unlocked","Debug codes Removed","Facebook login issue Fixed","Languages: Full Multi Languages","CPUs : arm64-v8a, armeabi-v7a"], download:"https://move2link.co/3f6bfea"},
+  
+{id:"capcut", title:"CapCut", category:"Aplikasi", image:"https://i.supaimg.com/948f12ac-64d9-4638-8700-dc285f01ffa5/92b05532-71c5-41a2-a84f-a6e3d757ddeb.webp", developer:"Bytedance Pte. Ltd.", version:"v19.9.0", size:"316 MB", downloads:0, updated:"0", desc:"CapCut adalah aplikasi edit video dengan fitur efek, filter, musik, transisi, dan template keren untuk membuat video menarik dengan mudah.", features:["Pro Features Activated","Ads Free Experience","Watermark Free Editing","All Pictures Unlocked","Exclusive Effects & Filters","Premium Audio Collection","Advanced AI Tools","High Quality Export","Clean Export Without Ending","Extra Editing Features"], download:"https://li-muchen-storeapp.blogspot.com/2026/12/cc-pro.html"},
+
+{id:"aureon", title:"Aureon", category:"Aplikasi", image:"https://i.postimg.cc/NfRrjRZs/26530e10-746f-4b6a-a5a9-ed6f08e1bcb3.jpg", developer:"Sanzy", version:"v3.5.2", size:"45 MB", downloads:0, updated:"0", desc:"Pemutar musik & video lokal dengan equalizer bawaan.", features:["Audio HD","Background play","Bebas iklan"], download:"https://li-muchen-storeapp.blogspot.com/2026/12/aureon.html"},
+
+{id:"wink", title:"Wink", category:"Aplikasi", image:"https://i.postimg.cc/sDWStYwJ/images.png", banner:"https://i.postimg.cc/sDWStYwJ/images.png", developer:"Meitu (China) Limited", version:"v3.19.6", size:"120 MB", downloads:0, updated:"0", desc:"Edit video tanpa watermark dengan fitur Pro terbuka.", features:["Tanpa watermark","Semua efek premium","Ekspor 4K"], download:"https://li-muchen-storeapp.blogspot.com/2026/12/wink.html"},
+
+{id:"bakso-simulator-2", title:"Bakso Simulator 2", category:"Game", image:"https://i.supaimg.com/948f12ac-64d9-4638-8700-dc285f01ffa5/956004b0-2fbd-4859-a465-fe833522c0e2.png", developer:"Akhir Pekan Studio", version:"v3.2.10", size:"258 MB", downloads:0, updated:"0", desc:"Bakso Simulator 2 adalah game simulasi berjualan bakso yang seru. Bangun usaha, layani pelanggan, kembangkan warung, dan jadilah juragan bakso paling sukses!", features:["Coin Unlimited","No Ads","Belanja Tampa Batas"], download:"https://li-muchen-storeapp.blogspot.com/2026/12/bakso-simulator-2.html"},
+
+{id:"orang-susah-simulator-indonesia", title:"Orang Susah Simulator Indonesia", category:"Game", image:"https://i.supaimg.com/948f12ac-64d9-4638-8700-dc285f01ffa5/c629ff5f-8763-4b97-9fe4-7c9939719df6.png", developer:"RioGames", version:"v0.1.18", size:"185 MB", downloads:0, updated:"0", desc:"Orang Susah Simulator Indonesia adalah game simulasi kehidupan sederhana dengan berbagai tantangan lucu dan seru untuk bertahan hidup dan mencari uang.", features:["Coin Unlimited","No Ads","Belanja Tampa Batas"], download:"https://li-muchen-storeapp.blogspot.com/2026/12/orang-susah-simulator-indonesia_0178158812.html"},
+  
+{id:"pinedrama", title:"PineDrama", category:"Aplikasi", image:"https://i.supaimg.com/948f12ac-64d9-4638-8700-dc285f01ffa5/de9485ef-584a-4da2-a7a2-fde16ba00e34.jpg", developer:"TikTok Pte. Ltd.", version:"v48.2.4", size:"120 MB", downloads:0, updated:"0", desc:"PineDrama adalah aplikasi hiburan untuk menonton drama pendek dengan berbagai cerita menarik, romantis, dan penuh aksi kapan saja.", features:["HushPine 0.0.1 (Key Features) Ad-Free & UI Cleanup: Splash/popup ads block, floating promos hide, feed buttons (save, follow, search) aur suggested accounts clean.","Media & Playback: Background play, playback speed/quality controls, auto-advance, SDR mode, H.264 preference, progress bar thumbnail, aur fit-to-screen.","Privacy & Security: Ghost mode, screenshot/screen-capture detection bypass, installed app scanning block, contact/location access governor, non-personalized search aur telemetry/AI profiling stop.","Network & Spoofing: SIM spoof, region spoof, network proxy, user certificates support, aur direct external links.","Interactions & Comments: Photo/voice comments enable, comment sorting/diagnostics, username ke bina comment copy, translate comments, duet/stitch enable.","System & Performance: Battery/resource governor, background data limit, cache clear, screen refresh rate lock, aur haptics/transitions disable.","Bypass & Tweaks: Google login fix, no-login mode, passkey/update checks skip, pass first-launch setup"], download:"https://li-muchen-storeapp.blogspot.com/2026/12/pinedrama_0399731547.html"}
+];
+
+const APP_CATS = ["Aplikasi"];
+const GAME_CATS = ["Game"];
+const isApp = p => APP_CATS.includes(p.category);
+const isGame = p => GAME_CATS.includes(p.category);
+
+const UPLOAD_AGO_MIN = {
+  capcut: 0, am1: 1, Aureon: 4, am2: 9, apk3: 16, apk4: 28,
+  apk5: 42, apk6: 58, cfg1: 85, cfg2: 130, mff1: 190, mff2: 260,
+  mff3: 340, am3: 12, am4: 35, am5: 70
+};
+
+const ADMIN_USER = "Xiulin4k";
+const ADMIN_PASS = "Xiulin4kndy30112008";
+const ADMIN_DISPLAY_NAME = "Xiulin4k"; /* nama admin yang ditampilkan */
+
+function slugify(str){
+  return String(str || "").toLowerCase().trim()
+    .replace(/[^a-z0-9\s-]/g,"")
+    .replace(/\s+/g,"-")
+    .replace(/-+/g,"-");
+}
+function findProductBySlug(slug){
+  const s = String(slug || "").toLowerCase();
+  return products.find(p => slugify(p.title) === s) || products.find(p => p.id.toLowerCase() === s);
+}
+function setHash(hash){
+  if (location.hash === hash) return;
+  if (history.pushState) history.pushState(null, "", hash);
+  else location.hash = hash;
+}
+
+function getCardImage(p){
+  return (p && (p.image || p.banner)) || "";
+}
+function getBanner(p){
+  return (p && (p.banner || p.image)) || "";
+}
+
+function parseUpdatedToTimestamp(str){
+  const now = Date.now();
+  if (!str) return now;
+  const s = String(str).toLowerCase().trim();
+  if (s === 'baru saja' || s === 'just now' || s === 'new') return now;
+  const m = s.match(/(\d+)\s*(detik|menit|jam|hari|minggu|bulan|tahun)/);
+  if (!m) return now;
+  const n = parseInt(m[1], 10);
+  const unit = m[2];
+  const map = {
+    detik: 1000,
+    menit: 60 * 1000,
+    jam: 3600 * 1000,
+    hari: 24 * 3600 * 1000,
+    minggu: 7 * 24 * 3600 * 1000,
+    bulan: 30 * 24 * 3600 * 1000,
+    tahun: 365 * 24 * 3600 * 1000
+  };
+  return now - n * (map[unit] || 0);
+}
+
+function formatRelativeTime(ts){
+  if (!ts) return 'Baru saja';
+  const diff = Date.now() - ts;
+  if (diff < 5000) return 'Baru saja';
+  const sec = Math.floor(diff / 1000);
+  if (sec < 60) return `${sec} detik lalu`;
+  const min = Math.floor(sec / 60);
+  if (min < 60) return `${min} menit lalu`;
+  const hr = Math.floor(min / 60);
+  if (hr < 24) return `${hr} jam lalu`;
+  const day = Math.floor(hr / 24);
+  if (day < 7) return `${day} hari lalu`;
+  const wk = Math.floor(day / 7);
+  if (wk < 4) return `${wk} minggu lalu`;
+  const mo = Math.floor(day / 30);
+  if (mo < 12) return `${mo} bulan lalu`;
+  return `${Math.floor(day / 365)} tahun lalu`;
+}
+
+function initProductTimestamps(){
+  const now = Date.now();
+  products.forEach(p => {
+    if (typeof p.uploadedAt === 'number'){
+      p._updatedAt = p.uploadedAt;
+    } else if (typeof UPLOAD_AGO_MIN[p.id] === 'number'){
+      p._updatedAt = now - UPLOAD_AGO_MIN[p.id] * 60000;
+    } else {
+      p._updatedAt = parseUpdatedToTimestamp(p.updated);
+    }
+  });
+}
+
+function getUpdatedLabel(p){
+  if (!p) return 'Baru saja';
+  return formatRelativeTime(p._updatedAt);
+}
+
+const downloadCounts = {};
+const listenedProducts = new Set();
+
+function effectiveDownloads(p){
+  if (!p) return 0;
+  return (p.downloads || 0) + (downloadCounts[p.id] || 0);
+}
+function sortByDownloads(list){
+  return [...list].sort((a, b) => effectiveDownloads(b) - effectiveDownloads(a));
+}
+function sortByNewestUpload(list){
+  return [...list].sort((a, b) => (b._updatedAt || 0) - (a._updatedAt || 0));
+}
+
+function cardHTML(p, opts){
+  opts = opts || {};
+  const imgSrc = getCardImage(p);
+  const revealed = revealedProducts.has(p.id) ? 'reveal' : '';
+  const dlValue = effectiveDownloads(p);
+
+  const dlBadge = dlValue > 0
+    ? `<span class="dl" data-dl-id="${p.id}">${dlValue.toLocaleString("id-ID")} unduhan</span>`
+    : "";
+
+  const upBadge = opts.showUploadTime
+    ? `<span class="app-up" data-up-id="${p.id}">${getUpdatedLabel(p)}</span>`
+    : "";
+
+  const metaRow = (dlBadge || upBadge)
+    ? `<div class="app-dl-row">${dlBadge}${upBadge}</div>`
+    : "";
+
+  return `<article class="app-card ${revealed}" data-id="${p.id}">
+    <img class="app-icon" src="${imgSrc}" alt="${p.title}" loading="lazy" onerror="this.src='${getCardImage(p)}'">
+    <div class="app-info">
+      <h3>${p.title}</h3>
+      <div class="app-dev">${p.developer || "Xiulin Studio"}</div>
+      ${metaRow}
+      <div class="app-meta">
+        <span>${p.version || "v1.0"}</span>
+        <span>${p.size || "—"}</span>
+      </div>
+    </div>
+    <button class="open-product" data-id="${p.id}" aria-label="Buka ${p.title}">
+      <svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg></button>
+  </article>`;
+}
+
+function renderList(container, list, opts){
+  if (!container) return;
+  container.innerHTML = list.length
+    ? list.map(p => cardHTML(p, opts)).join("")
+    : `<div class="empty">Tidak ada data pada kategori ini.</div>`;
+  observeCards();
+}
+
+document.body.classList.add('js-reveal');
+const revealedProducts = new Set();
+const revealQueue = [];
+let revealTimer = null;
+
+function processRevealQueue(){
+  if (revealQueue.length === 0){ revealTimer = null; return; }
+  const el = revealQueue.shift();
+  el.classList.add('reveal');
+  if (el.dataset.id) revealedProducts.add(el.dataset.id);
+  revealTimer = setTimeout(processRevealQueue, 70);
+}
+
+const cardObserver = ('IntersectionObserver' in window)
+  ? new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting){
+          revealQueue.push(entry.target);
+          cardObserver.unobserve(entry.target);
+          if (!revealTimer) processRevealQueue();
+        }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' })
+  : null;
+
+function observeCards(){
+  if (!cardObserver){
+    document.querySelectorAll('.app-card:not(.reveal)').forEach(el => {
+      el.classList.add('reveal');
+      if (el.dataset.id) revealedProducts.add(el.dataset.id);
+    });
+    return;
+  }
+  document.querySelectorAll('.app-card:not(.reveal)').forEach(el => cardObserver.observe(el));
+}
+
+/* ============ FIREBASE ============ */
+const firebaseConfig = {
+  apiKey: "AIzaSyBKalEpeO2lGr1zfDnFwf3GNeUVmCK1lDk",
+  authDomain: "li-muchen-2748672625.firebaseapp.com",
+  databaseURL: "https://li-muchen-2748672625-default-rtdb.firebaseio.com",
+  projectId: "li-muchen-2748672625",
+  storageBucket: "li-muchen-2748672625.firebasestorage.app",
+  messagingSenderId: "85753732548",
+  appId: "1:85753732548:web:066ab0d138079cb4275891",
+  measurementId: "G-GH7JL5Y24Q"
+};
+
+let db = null;
+
+function getDeviceId(){
+  let id;
+  try {
+    id = localStorage.getItem('xiulin_device_id');
+    if (!id){
+      id = 'dev_' + Date.now().toString(36) + '_' + Math.random().toString(36).slice(2, 12);
+      localStorage.setItem('xiulin_device_id', id);
+    }
+  } catch(e){
+    id = 'sess_' + Date.now().toString(36) + '_' + Math.random().toString(36).slice(2, 12);
+  }
+  return id;
+}
+const deviceId = getDeviceId();
+
+function initFirebase(){
+  if (typeof firebase === 'undefined') return;
+  try {
+    firebase.initializeApp(firebaseConfig);
+    db = firebase.database();
+
+    db.ref(`admins/${ADMIN_USER}`).once('value').then(snap => {
+      if (!snap.exists()){
+        db.ref(`admins/${ADMIN_USER}`).set({
+          password: ADMIN_PASS,
+          role: "admin",
+          displayName: ADMIN_DISPLAY_NAME,
+          createdAt: Date.now()
+        });
+      }
+    }).catch(()=>{});
+
+    products.forEach(p => listenDownloads(p.id));
+    products.forEach(p => listenMetaTime(p.id));
+    listenNotifications();
+  } catch(e){ console.warn('[Xiulin] Firebase init error:', e); }
+}
+
+function listenDownloads(productId){
+  if (!db || listenedProducts.has(productId)) return;
+  listenedProducts.add(productId);
+  db.ref(`downloads/${productId}`).on('value', snapshot => {
+    const count = snapshot.exists() ? Object.keys(snapshot.val()).length : 0;
+    updateDownloadDisplays(productId, count);
+  }, err => console.warn('[Xiulin] Listen error:', err));
+}
+
+const listenedMeta = new Set();
+function listenMetaTime(productId){
+  if (!db || listenedMeta.has(productId)) return;
+  listenedMeta.add(productId);
+  const ref = db.ref(`meta/${productId}/uploadedAt`);
+
+  ref.once('value').then(snap => {
+    if (!snap.exists()){
+      const p = products.find(x => x.id === productId);
+      if (p && p._updatedAt){
+        ref.set(p._updatedAt).catch(()=>{});
+      }
+    }
+  }).catch(()=>{});
+
+  ref.on('value', snap => {
+    const p = products.find(x => x.id === productId);
+    if (!p) return;
+    if (snap.exists() && typeof snap.val() === 'number'){
+      p._updatedAt = snap.val();
+      refreshUploadLabels();
+      if (currentPage === 'home') renderHome();
+      if (currentPage === 'detail' && currentProduct && currentProduct.id === productId && detailUpdated){
+        detailUpdated.textContent = getUpdatedLabel(currentProduct);
+      }
+      if (isAdmin && adminModal && adminModal.classList.contains('show')){
+        renderAdminProductList();
+      }
+    }
+  }, err => console.warn('[Xiulin] Meta listen error:', err));
+}
+
+function refreshUploadLabels(){
+  document.querySelectorAll('[data-up-id]').forEach(el => {
+    const p = products.find(x => x.id === el.dataset.upId);
+    if (p) el.textContent = getUpdatedLabel(p);
+  });
+}
+
+let reSortTimer = null;
+function scheduleReSort(){
+  clearTimeout(reSortTimer);
+  reSortTimer = setTimeout(() => resortCurrentPage(), 250);
+}
+
+function updateDownloadDisplays(productId, count){
+  downloadCounts[productId] = count;
+  const p = products.find(x => x.id === productId);
+  if (!p) return;
+  const eff = effectiveDownloads(p);
+  const num = eff.toLocaleString('id-ID');
+
+  document.querySelectorAll(`[data-dl-id="${productId}"]`).forEach(el => {
+    el.textContent = num + ' unduhan';
+  });
+
+  if (currentProduct && currentProduct.id === productId){
+    const detailDl = document.getElementById('detailDownloads');
+    if (detailDl) detailDl.textContent = num;
+  }
+  scheduleReSort();
+}
+
+function countDownload(productId){
+  if (!db) return;
+  const ref = db.ref(`downloads/${productId}/${deviceId}`);
+  ref.once('value').then(snap => {
+    if (!snap.exists()) ref.set(Date.now());
+  }).catch(err => console.warn('[Xiulin] Count download error:', err));
+}
+
+/* ============ NOTIFIKASI ============ */
+let notifications = [];
+let isAdmin = false;
+let notifListener = null;
+
+try {
+  isAdmin = localStorage.getItem('xiulin_is_admin') === '1';
+} catch(e){ isAdmin = false; }
+
+function getNotifLastSeen(){
+  try { return parseInt(localStorage.getItem('xiulin_notif_seen') || '0', 10); }
+  catch(e){ return 0; }
+}
+function setNotifLastSeen(ts){
+  try { localStorage.setItem('xiulin_notif_seen', String(ts)); } catch(e){}
+}
+
+function listenNotifications(){
+  if (!db) return;
+  if (notifListener) db.ref('notifications').off('value', notifListener);
+  notifListener = db.ref('notifications').limitToLast(50).on('value', snap => {
+    notifications = [];
+    if (snap.exists()){
+      snap.forEach(child => {
+        const v = child.val() || {};
+        notifications.push({
+          id: child.key,
+          title: v.title || 'Notifikasi',
+          message: v.message || '',
+          image: v.image || '',
+          link: v.link || '',
+          ts: v.ts || 0,
+          by: v.by || 'Admin',
+          byName: v.byName || v.by || 'Admin'
+        });
+      });
+      notifications.sort((a,b) => (b.ts || 0) - (a.ts || 0));
+    }
+    renderNotifPage();
+    updateNotifBadge();
+  }, err => console.warn('[Xiulin] Notif listen error:', err));
+}
+
+function updateNotifBadge(){
+  const badge = document.getElementById('notifyBadge');
+  if (!badge) return;
+  const lastSeen = getNotifLastSeen();
+  const unread = notifications.filter(n => (n.ts || 0) > lastSeen).length;
+  if (unread > 0){
+    badge.textContent = unread > 99 ? '99+' : String(unread);
+    badge.classList.add('show');
+  } else {
+    badge.classList.remove('show');
+    badge.textContent = '';
+  }
+}
+
+/* Validasi URL aman (hanya http/https) */
+function safeLinkUrl(url){
+  if (!url) return '';
+  const s = String(url).trim();
+  if (!s) return '';
+  try {
+    const u = new URL(s);
+    if (u.protocol === 'http:' || u.protocol === 'https:') return u.href;
+    return '';
+  } catch(e){
+    /* Coba tambah https:// jika user hanya ketik domain */
+    try {
+      const u2 = new URL('https://' + s);
+      if (u2.protocol === 'https:') return u2.href;
+    } catch(err2){}
+    return '';
+  }
+}
+
+function renderNotifPage(){
+  const list = document.getElementById('notifPageList');
+  const countEl = document.getElementById('notifPageCount');
+  if (!list) return;
+  if (countEl){
+    countEl.textContent = notifications.length
+      ? `${notifications.length} notifikasi • klik untuk menandai sudah dibaca`
+      : 'Belum ada notifikasi.';
+  }
+  if (!notifications.length){
+    list.innerHTML = `<div class="notif-page-empty">
+      <svg viewBox="0 0 24 24"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"/></svg>
+      Belum ada notifikasi.
+    </div>`;
+    return;
+  }
+  const lastSeen = getNotifLastSeen();
+  list.innerHTML = notifications.map(n => {
+    const unread = (n.ts || 0) > lastSeen;
+    const imgHTML = n.image ? `<img class="notif-img" src="${n.image}" alt="Foto notifikasi" loading="lazy">` : '';
+    const linkHref = safeLinkUrl(n.link);
+    const linkHTML = linkHref
+      ? `<a class="notif-link" href="${escapeHTML(linkHref)}" target="_blank" rel="noopener noreferrer" data-link-click="1">
+           <svg viewBox="0 0 24 24"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+           <span>${escapeHTML(linkHref)}</span>
+         </a>`
+      : '';
+    return `<div class="notif-page-item ${unread ? 'unread' : ''}" data-notif-ts="${n.ts || 0}">
+      <h4>${escapeHTML(n.title)}</h4>
+      <p>${escapeHTML(n.message)}</p>
+      ${imgHTML}
+      ${linkHTML}
+      <small>${formatRelativeTime(n.ts)} • <span class="notif-by">Admin: ${escapeHTML(n.byName || n.by)}</span></small>
+    </div>`;
+  }).join('');
+}
+
+function escapeHTML(str){
+  return String(str || '')
+    .replace(/&/g,'&amp;')
+    .replace(/</g,'&lt;')
+    .replace(/>/g,'&gt;')
+    .replace(/"/g,'&quot;')
+    .replace(/'/g,'&#39;');
+}
+
+function markNotifSeen(){
+  if (!notifications.length) return;
+  const latest = Math.max(...notifications.map(n => n.ts || 0), Date.now());
+  setNotifLastSeen(latest);
+  updateNotifBadge();
+  renderNotifPage();
+}
+
+/* ============ ADMIN MODAL ============ */
+const adminOpenBtn = document.getElementById('adminOpenBtn');
+const adminLogoutBtn = document.getElementById('adminLogoutBtn');
+const adminModal = document.getElementById('adminModal');
+const adminClose = document.getElementById('adminClose');
+const adminLoginView = document.getElementById('adminLoginView');
+const adminPanelView = document.getElementById('adminPanelView');
+const adminTitle = document.getElementById('adminTitle');
+const adminProdList = document.getElementById('adminProdList');
+const adminError = document.getElementById('adminError');
+
+function updateAdminButtonsUI(){
+  if (!adminOpenBtn || !adminLogoutBtn) return;
+  if (isAdmin){
+    adminOpenBtn.textContent = 'Panel Admin';
+    adminLogoutBtn.classList.remove('hidden');
+  } else {
+    adminOpenBtn.textContent = 'Login Admin';
+    adminLogoutBtn.classList.add('hidden');
+  }
+}
+
+/* NEW: Set admin identity display */
+function setAdminIdentity(name){
+  const displayName = name || ADMIN_DISPLAY_NAME;
+  const nameEl = document.getElementById('adminNameDisplay');
+  const avEl = document.getElementById('adminAvatar');
+  if (nameEl) nameEl.textContent = displayName;
+  if (avEl){
+    const initial = String(displayName).trim().charAt(0).toUpperCase() || 'A';
+    avEl.textContent = initial;
+  }
+  /* simpan nama admin yang sedang login untuk dipakai saat kirim notif */
+  try { localStorage.setItem('xiulin_admin_name', displayName); } catch(e){}
+}
+
+function getCurrentAdminName(){
+  try {
+    const saved = localStorage.getItem('xiulin_admin_name');
+    return saved || ADMIN_DISPLAY_NAME;
+  } catch(e){
+    return ADMIN_DISPLAY_NAME;
+  }
+}
+
+function openAdminModal(){
+  if (!adminModal) return;
+  if (isAdmin){
+    adminTitle.textContent = 'Panel Admin';
+    adminLoginView.classList.add('hidden');
+    adminPanelView.classList.remove('hidden');
+    setAdminIdentity(getCurrentAdminName());
+    renderAdminProductList();
+  } else {
+    adminTitle.textContent = 'Login Admin';
+    adminLoginView.classList.remove('hidden');
+    adminPanelView.classList.add('hidden');
+    adminError.textContent = '';
+    document.getElementById('adminUser').value = '';
+    document.getElementById('adminPass').value = '';
+  }
+  adminModal.classList.add('show');
+  adminModal.setAttribute('aria-hidden','false');
+  document.body.style.overflow = 'hidden';
+}
+function closeAdminModal(){
+  if (!adminModal) return;
+  adminModal.classList.remove('show');
+  adminModal.setAttribute('aria-hidden','true');
+  document.body.style.overflow = '';
+}
+
+let adminSearchQuery = '';
+
+function renderAdminProductList(){
+  if (!adminProdList) return;
+  const q = normalizeQuery(adminSearchQuery).toLowerCase();
+  let list = products;
+  if (q){
+    const tokens = q.split(' ').filter(Boolean);
+    list = products.filter(p => {
+      const hay = [p.title, p.category, p.developer, p.desc].join(' ').toLowerCase();
+      return tokens.every(t => hay.includes(t));
+    });
+  }
+  if (!list.length){
+    adminProdList.innerHTML = `<div class="admin-prod-empty">Tidak ada aplikasi yang cocok.</div>`;
+    return;
+  }
+  adminProdList.innerHTML = list.map(p => `
+    <div class="admin-prod-item">
+      <img class="admin-prod-img" src="${getCardImage(p)}" alt="${escapeHTML(p.title)}" loading="lazy">
+      <div class="admin-prod-info">
+        <strong>${escapeHTML(p.title)}</strong>
+        <small>${escapeHTML(p.category)} • ${getUpdatedLabel(p)}</small>
+      </div>
+      <button class="admin-reset-btn" data-reset-id="${p.id}" type="button">Reset</button>
+    </div>
+  `).join('');
+}
+
+function adminLogin(){
+  const user = (document.getElementById('adminUser').value || '').trim();
+  const pass = document.getElementById('adminPass').value || '';
+  adminError.textContent = '';
+
+  if (!user || !pass){
+    adminError.textContent = 'Username dan password wajib diisi.';
+    return;
+  }
+  if (!db){
+    adminError.textContent = 'Database belum siap. Coba beberapa saat lagi.';
+    return;
+  }
+
+  const finishLogin = (ok, displayName) => {
+    if (ok){
+      isAdmin = true;
+      try { localStorage.setItem('xiulin_is_admin', '1'); } catch(e){}
+      setAdminIdentity(displayName || user || ADMIN_DISPLAY_NAME);
+      updateAdminButtonsUI();
+      adminError.textContent = '';
+      adminLoginView.classList.add('hidden');
+      adminPanelView.classList.remove('hidden');
+      adminTitle.textContent = 'Panel Admin';
+      renderAdminProductList();
+      showToast('Login admin berhasil');
+    } else {
+      adminError.textContent = 'Username atau password salah.';
+    }
+  };
+
+  db.ref(`admins/${user}`).once('value').then(snap => {
+    const v = snap.exists() ? snap.val() : null;
+    const stored = v ? v.password : null;
+    const displayName = (v && v.displayName) ? v.displayName : user;
+    const ok = (stored === pass) || (user === ADMIN_USER && pass === ADMIN_PASS);
+    finishLogin(ok, displayName);
+  }).catch(err => {
+    console.warn('[Xiulin] Admin check error:', err);
+    finishLogin(user === ADMIN_USER && pass === ADMIN_PASS, ADMIN_DISPLAY_NAME);
+  });
+}
+
+function adminLogout(){
+  isAdmin = false;
+  try {
+    localStorage.removeItem('xiulin_is_admin');
+    localStorage.removeItem('xiulin_admin_name');
+  } catch(e){}
+  updateAdminButtonsUI();
+  closeAdminModal();
+  showToast('Logout admin');
+}
+
+function adminResetTime(productId){
+  if (!isAdmin || !db) return;
+  const btn = adminProdList.querySelector(`[data-reset-id="${productId}"]`);
+  if (btn){ btn.disabled = true; btn.textContent = '...'; }
+
+  const now = Date.now();
+  db.ref(`meta/${productId}/uploadedAt`).set(now).then(() => {
+    const p = products.find(x => x.id === productId);
+    if (p) p._updatedAt = now;
+    refreshUploadLabels();
+    if (currentPage === 'home') renderHome();
+    if (currentPage === 'detail' && currentProduct && currentProduct.id === productId && detailUpdated){
+      detailUpdated.textContent = getUpdatedLabel(currentProduct);
+    }
+    if (btn){ btn.disabled = false; btn.textContent = 'Reset'; }
+    renderAdminProductList();
+    showToast('Waktu upload di-reset ke sekarang');
+  }).catch(err => {
+    console.warn('[Xiulin] Reset time error:', err);
+    if (btn){ btn.disabled = false; btn.textContent = 'Reset'; }
+    showToast('Gagal reset waktu');
+  });
+}
+
+let adminSelectedPhoto = null;
+
+function compressImage(file, maxW, quality){
+  return new Promise((resolve, reject) => {
+    const reader = new FileReader();
+    reader.onload = e => {
+      const img = new Image();
+      img.onload = () => {
+        try {
+          const scale = Math.min(1, maxW / img.width);
+          const w = Math.max(1, Math.round(img.width * scale));
+          const h = Math.max(1, Math.round(img.height * scale));
+          const canvas = document.createElement('canvas');
+          canvas.width = w;
+          canvas.height = h;
+          const ctx = canvas.getContext('2d');
+          ctx.fillStyle = '#ffffff';
+          ctx.fillRect(0, 0, w, h);
+          ctx.drawImage(img, 0, 0, w, h);
+          resolve(canvas.toDataURL('image/jpeg', quality));
+        } catch(err){ reject(err); }
+      };
+      img.onerror = reject;
+      img.src = e.target.result;
+    };
+    reader.onerror = reject;
+    reader.readAsDataURL(file);
+  });
+}
+
+function setAdminPhotoPreview(dataUrl){
+  const preview = document.getElementById('adminPhotoPreview');
+  const img = document.getElementById('adminPhotoPreviewImg');
+  if (!preview || !img) return;
+  if (dataUrl){
+    img.src = dataUrl;
+    preview.classList.add('show');
+  } else {
+    img.src = '';
+    preview.classList.remove('show');
+  }
+}
+
+async function handleAdminPhotoFile(file){
+  if (!file) return;
+  if (!file.type || !file.type.startsWith('image/')){
+    showToast('File harus berupa gambar');
+    return;
+  }
+  const preview = document.getElementById('adminPhotoPreview');
+  if (preview) preview.classList.add('loading');
+  try {
+    const dataUrl = await compressImage(file, 720, 0.72);
+    adminSelectedPhoto = dataUrl;
+    setAdminPhotoPreview(dataUrl);
+  } catch(e){
+    console.warn('[Xiulin] Photo compress error:', e);
+    showToast('Gagal memuat foto');
+  } finally {
+    if (preview) preview.classList.remove('loading');
+  }
+}
+
+function clearAdminPhoto(){
+  adminSelectedPhoto = null;
+  setAdminPhotoPreview(null);
+  const gi = document.getElementById('adminPhotoGalleryInput');
+  const ci = document.getElementById('adminPhotoCameraInput');
+  if (gi) gi.value = '';
+  if (ci) ci.value = '';
+}
+
+function adminSendNotification(){
+  const titleEl = document.getElementById('notifTitleInput');
+  const msgEl = document.getElementById('notifMsgInput');
+  const linkEl = document.getElementById('notifLinkInput');
+  const errEl = document.getElementById('notifSendError');
+  const title = (titleEl.value || '').trim();
+  const message = (msgEl.value || '').trim();
+  const rawLink = (linkEl.value || '').trim();
+  errEl.textContent = '';
+
+  if (!title){ errEl.textContent = 'Judul wajib diisi.'; return; }
+  if (!message){ errEl.textContent = 'Pesan wajib diisi.'; return; }
+  if (!db){ errEl.textContent = 'Database belum siap.'; return; }
+
+  /* Validasi link jika diisi */
+  let safeLink = '';
+  if (rawLink){
+    safeLink = safeLinkUrl(rawLink);
+    if (!safeLink){
+      errEl.textContent = 'Format link tidak valid. Gunakan http:// atau https://';
+      return;
+    }
+  }
+
+  const btn = document.getElementById('notifSendBtn');
+  btn.disabled = true;
+  btn.textContent = 'Mengirim...';
+
+  const adminName = getCurrentAdminName();
+  const payload = {
+    title,
+    message,
+    ts: Date.now(),
+    by: ADMIN_USER,
+    byName: adminName
+  };
+  if (adminSelectedPhoto) payload.image = adminSelectedPhoto;
+  if (safeLink) payload.link = safeLink;
+
+  db.ref('notifications').push(payload).then(() => {
+    titleEl.value = '';
+    msgEl.value = '';
+    linkEl.value = '';
+    clearAdminPhoto();
+    errEl.textContent = '';
+    btn.disabled = false;
+    btn.textContent = 'Kirim Notifikasi';
+    showToast('Notifikasi terkirim ke lonceng');
+  }).catch(err => {
+    console.warn('[Xiulin] Send notif error:', err);
+    errEl.textContent = 'Gagal mengirim notifikasi.';
+    btn.disabled = false;
+    btn.textContent = 'Kirim Notifikasi';
+  });
+}
+
+/* === Event listeners === */
+if (adminOpenBtn){
+  adminOpenBtn.addEventListener('click', () => openAdminModal());
+}
+if (adminLogoutBtn) adminLogoutBtn.addEventListener('click', adminLogout);
+if (adminClose) adminClose.addEventListener('click', closeAdminModal);
+if (adminModal){
+  adminModal.addEventListener('click', e => {
+    if (e.target === adminModal) closeAdminModal();
+  });
+}
+if (document.getElementById('adminLoginSubmit')){
+  document.getElementById('adminLoginSubmit').addEventListener('click', adminLogin);
+}
+['adminPass','adminUser'].forEach(id => {
+  const el = document.getElementById(id);
+  if (!el) return;
+  el.addEventListener('keydown', e => {
+    if (e.key === 'Enter'){ e.preventDefault(); adminLogin(); }
+  });
+});
+if (adminProdList){
+  adminProdList.addEventListener('click', e => {
+    const btn = e.target.closest('[data-reset-id]');
+    if (!btn) return;
+    adminResetTime(btn.dataset.resetId);
+  });
+}
+if (document.getElementById('notifSendBtn')){
+  document.getElementById('notifSendBtn').addEventListener('click', adminSendNotification);
+}
+
+const adminProdSearch = document.getElementById('adminProdSearch');
+if (adminProdSearch){
+  adminProdSearch.addEventListener('input', () => {
+    adminSearchQuery = adminProdSearch.value || '';
+    renderAdminProductList();
+  });
+}
+
+const adminPhotoGalleryBtn = document.getElementById('adminPhotoGallery');
+const adminPhotoCameraBtn = document.getElementById('adminPhotoCamera');
+const adminPhotoGalleryInput = document.getElementById('adminPhotoGalleryInput');
+const adminPhotoCameraInput = document.getElementById('adminPhotoCameraInput');
+const adminPhotoRemoveBtn = document.getElementById('adminPhotoRemove');
+
+if (adminPhotoGalleryBtn && adminPhotoGalleryInput){
+  adminPhotoGalleryBtn.addEventListener('click', () => adminPhotoGalleryInput.click());
+}
+if (adminPhotoCameraBtn && adminPhotoCameraInput){
+  adminPhotoCameraBtn.addEventListener('click', () => adminPhotoCameraInput.click());
+}
+if (adminPhotoGalleryInput){
+  adminPhotoGalleryInput.addEventListener('change', e => {
+    const f = e.target.files && e.target.files[0];
+    handleAdminPhotoFile(f);
+  });
+}
+if (adminPhotoCameraInput){
+  adminPhotoCameraInput.addEventListener('change', e => {
+    const f = e.target.files && e.target.files[0];
+    handleAdminPhotoFile(f);
+  });
+}
+if (adminPhotoRemoveBtn){
+  adminPhotoRemoveBtn.addEventListener('click', clearAdminPhoto);
+}
+
+/* Notif page list: tap item → mark read (kecuali klik link) */
+const notifPageList = document.getElementById('notifPageList');
+if (notifPageList){
+  notifPageList.addEventListener('click', e => {
+    /* Jika klik link, jangan tutup/tandai dulu - biar browser buka link */
+    if (e.target.closest('.notif-link')) return;
+    const item = e.target.closest('.notif-page-item');
+    if (!item) return;
+    markNotifSeen();
+  });
+}
+
+const notifPageBackBtn = document.getElementById('notifPageBack');
+if (notifPageBackBtn){
+  notifPageBackBtn.addEventListener('click', () => {
+    showPage(notifReturnPage || 'home');
+  });
+}
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape'){
+    closeShareModal();
+    closeAdminModal();
+  }
+});
+
+/* ============ ELEMEN REF ============ */
+const homeGrid = document.getElementById("homeProducts");
+const appGrid = document.getElementById("appProducts");
+const gameGrid = document.getElementById("gameProducts");
+const searchResults = document.getElementById("searchResults");
+const searchCount = document.getElementById("searchCount");
+const searchInput = document.getElementById("searchInput");
+const searchForm = document.getElementById("searchForm");
+const searchSubmitBtn = document.getElementById("searchSubmitBtn");
+const popularAppsBox = document.getElementById("popularApps");
+const popularGamesBox = document.getElementById("popularGames");
+const appCount = document.getElementById("appCount");
+const gameCount = document.getElementById("gameCount");
+
+let homeFilter = "Semua";
+let currentPage = "home";
+let detailReturnPage = "home";
+let notifReturnPage = "home";
+let currentProduct = null;
+
+function renderHome(){
+  const filtered = products.filter(p => {
+    if (homeFilter === "Semua") return true;
+    if (homeFilter === "Aplikasi") return isApp(p);
+    if (homeFilter === "Game") return isGame(p);
+    return true;
+  });
+  const newest = sortByNewestUpload(filtered).slice(0, 6);
+  renderList(homeGrid, newest, { showUploadTime: true });
+}
+function renderPopularApps(){
+  renderList(popularAppsBox, sortByDownloads(products.filter(isApp)).slice(0, 6));
+}
+function renderPopularGames(){
+  renderList(popularGamesBox, sortByDownloads(products.filter(isGame)).slice(0, 6));
+}
+function renderApps(){
+  const list = sortByDownloads(products.filter(isApp));
+  renderList(appGrid, list);
+  appCount.textContent = `${list.length} aplikasi tersedia`;
+}
+function renderGames(){
+  const list = sortByDownloads(products.filter(isGame));
+  renderList(gameGrid, list);
+  gameCount.textContent = `${list.length} game tersedia`;
+}
+
+function normalizeQuery(str){
+  return String(str || "").replace(/\s+/g, " ").trim();
+}
+
+function renderSearch(closeKeyboard){
+  const raw = searchInput.value || "";
+  const q = normalizeQuery(raw).toLowerCase();
+
+  if (!q){
+    searchResults.innerHTML = `<div class="empty">Ketik kata kunci untuk mencari aplikasi atau game.</div>`;
+    searchCount.textContent = "Ketik kata kunci untuk mencari aplikasi atau game.";
+    if (closeKeyboard) blurSearchKeyboard();
+    return;
+  }
+
+  const tokens = q.split(" ").filter(Boolean);
+  const list = sortByDownloads(products.filter(p => {
+    const haystack = [
+      p.title || "",
+      p.category || "",
+      p.developer || "",
+      p.desc || ""
+    ].join(" ").toLowerCase();
+    return tokens.every(t => haystack.includes(t));
+  }));
+
+  const displayQuery = normalizeQuery(raw);
+  searchCount.textContent = `${list.length} hasil untuk "${displayQuery}"`;
+  searchResults.innerHTML = list.length
+    ? list.map(p => cardHTML(p)).join("")
+    : `<div class="empty">Tidak ada hasil untuk "${displayQuery}".</div>`;
+  observeCards();
+
+  if (closeKeyboard) blurSearchKeyboard();
+}
+
+function blurSearchKeyboard(){
+  try {
+    searchInput.blur();
+    if (document.activeElement && typeof document.activeElement.blur === 'function'){
+      document.activeElement.blur();
+    }
+    const prevViewport = window.scrollY;
+    window.scrollTo(0, prevViewport);
+  } catch(e){}
+}
+
+function resortCurrentPage(){
+  if (currentPage === 'home'){ renderHome(); renderPopularApps(); renderPopularGames(); }
+  else if (currentPage === 'aplikasi') renderApps();
+  else if (currentPage === 'game') renderGames();
+  else if (currentPage === 'search') renderSearch(false);
+}
+
+renderHome(); renderPopularApps(); renderPopularGames();
+renderApps(); renderGames(); renderSearch(false);
+
+function bindFilters(wrapId, setFilter, rerender){
+  const wrap = document.getElementById(wrapId);
+  if (!wrap) return;
+  wrap.addEventListener("click", e => {
+    const btn = e.target.closest(".cat");
+    if (!btn) return;
+    wrap.querySelectorAll(".cat").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    setFilter(btn.dataset.filter);
+    rerender();
+  });
+}
+bindFilters("homeCategories", f => homeFilter = f, renderHome);
+
+searchInput.addEventListener("input", () => renderSearch(false));
+
+searchForm.addEventListener("submit", e => {
+  e.preventDefault();
+  const cleaned = normalizeQuery(searchInput.value);
+  searchInput.value = cleaned;
+  renderSearch(true);
+});
+
+searchInput.addEventListener("keydown", e => {
+  if (e.key === "Enter" || e.keyCode === 13){
+    e.preventDefault();
+    const cleaned = normalizeQuery(searchInput.value);
+    searchInput.value = cleaned;
+    renderSearch(true);
+  }
+});
+
+/* ============ META TAGS DINAMIS ============ */
+function setMeta(key, val){
+  let el = document.head.querySelector(`meta[property="${key}"]`)
+        || document.head.querySelector(`meta[name="${key}"]`);
+  if (!el){
+    el = document.createElement('meta');
+    if (key.startsWith('og:') || key.startsWith('article:')) el.setAttribute('property', key);
+    else el.setAttribute('name', key);
+    document.head.appendChild(el);
+  }
+  el.setAttribute('content', val);
+}
+
+const DEFAULT_META = {
+  title: "Xiulin4kMods.ID — Official Download Platform",
+  desc: "Xiulin4kMods.ID — Official Download Platform untuk aplikasi, game, dan premium mods. Gratis, terbaru, dan terpercaya.",
+  img: "https://i.supaimg.com/948f12ac-64d9-4638-8700-dc285f01ffa5/3cba163f-6a6a-42da-b9d6-cfb9d6c6b9d1.png",
+  url: "https://xiulin4kmods.id/"
+};
+
+function resetShareMeta(){
+  setMeta('og:title', DEFAULT_META.title);
+  setMeta('og:description', DEFAULT_META.desc);
+  setMeta('og:image', DEFAULT_META.img);
+  setMeta('og:url', DEFAULT_META.url);
+  setMeta('og:type', 'website');
+  setMeta('twitter:title', DEFAULT_META.title);
+  setMeta('twitter:description', DEFAULT_META.desc);
+  setMeta('twitter:image', DEFAULT_META.img);
+  setMeta('description', DEFAULT_META.desc);
+}
+
+function updateShareMeta(p){
+  const title = `${p.title} — ${p.category} | Xiulin4kMods.ID`;
+  const feats = (p.features || []).join(', ');
+  let desc = p.desc || '';
+  if (feats) desc += (desc ? ' — ' : '') + 'Fitur Mod: ' + feats;
+  desc = desc.slice(0, 220);
+  const img = getBanner(p);
+  const url = location.href;
+
+  setMeta('og:title', title);
+  setMeta('og:description', desc);
+  setMeta('og:image', img);
+  setMeta('og:image:width', '1200');
+  setMeta('og:image:height', '630');
+  setMeta('og:url', url);
+  setMeta('og:type', 'website');
+  setMeta('twitter:card', 'summary_large_image');
+  setMeta('twitter:title', title);
+  setMeta('twitter:description', desc);
+  setMeta('twitter:image', img);
+  setMeta('description', desc);
+  document.title = title;
+}
+
+/* ============ LIQUID GEL BOTTOM NAV CONTROLLER ============ */
+const liquidNav = (function(){
+  const navInner = document.getElementById('navInner');
+  const pill = document.getElementById('navLiquidPill');
+  const aura = document.getElementById('navLiquidAura');
+  if (!navInner || !pill || !aura) return { syncToPage: function(){}, measure: function(){} };
+
+  const items = Array.from(navInner.querySelectorAll('.nav-item'));
+  if (!items.length) return { syncToPage: function(){}, measure: function(){} };
+
+  let metrics = [];
+  let pillW = 56;
+  let pillH = 82;
+  let minCenter = 0;
+  let maxCenter = 0;
+  let activeIdx = 0;
+
+  let pillCenter = 0;
+  let pillTarget = 0;
+  let pillVel = 0;
+  let auraCenter = 0;
+  let stretchX = 1;
+  let stretchY = 1;
+  let targetStretchX = 1;
+  let targetStretchY = 1;
+  let skewX = 0;
+  let targetSkewX = 0;
+
+  let dent = 0;
+  let dentVel = 0;
+  let isPressingIcon = false;
+
+  let isDragging = false;
+  let pointerId = null;
+  let startX = 0;
+  let lastX = 0;
+  let lastMoveTime = 0;
+  let downLocalX = 0;
+  let moved = false;
+  let downIdx = 0;
+  let nearIdx = 0;
+  let rafId = null;
+  let innerRect = null;
+
+  function measure(){
+    innerRect = navInner.getBoundingClientRect();
+    metrics = items.map(el => {
+      const r = el.getBoundingClientRect();
+      return {
+        el,
+        page: el.dataset.page,
+        centerX: (r.left - innerRect.left) + r.width / 2,
+        width: r.width
+      };
+    });
+    pillW = Math.max(44, metrics[0].width - 4);
+    pillH = pill.getBoundingClientRect().height || 82;
+    pill.style.width = pillW + 'px';
+    aura.style.width = (pillW * 1.24) + 'px';
+    minCenter = metrics[0].centerX;
+    maxCenter = metrics[metrics.length - 1].centerX;
+
+    if (!isDragging && Math.abs(pillTarget - pillCenter) < 1){
+      pillCenter = metrics[activeIdx].centerX;
+      pillTarget = pillCenter;
+      auraCenter = pillCenter;
+      applyTransforms();
+    }
+  }
+
+  function clampRubber(x, min, max){
+    if (x < min){
+      const over = min - x;
+      return min - Math.min(over * 0.32, 26);
+    }
+    if (x > max){
+      const over = x - max;
+      return max + Math.min(over * 0.32, 26);
+    }
+    return x;
+  }
+
+  function findNearestIndex(centerX){
+    let best = 0;
+    let bestDist = Infinity;
+    for (let i = 0; i < metrics.length; i++){
+      const d = Math.abs(metrics[i].centerX - centerX);
+      if (d < bestDist){
+        bestDist = d;
+        best = i;
+      }
+    }
+    return best;
+  }
+
+  function updateHighlight(idx, keepActive){
+    nearIdx = idx;
+    items.forEach((el, i) => {
+      el.classList.toggle('liquid-near', !isDragging && !keepActive ? false : i === idx);
+    });
+  }
+
+  function setActiveIndex(idx){
+    activeIdx = Math.max(0, Math.min(items.length - 1, idx));
+    items.forEach((el, i) => {
+      el.classList.toggle('active', i === activeIdx);
+      el.classList.remove('liquid-near');
+    });
+    nearIdx = activeIdx;
+  }
+
+  function jellyIcon(btn){
+    if (!btn) return;
+    btn.classList.remove('jelly-pop');
+    void btn.offsetWidth;
+    btn.classList.add('jelly-pop');
+    setTimeout(() => btn.classList.remove('jelly-pop'), 620);
+  }
+
+  function applyTransforms(){
+    const pillLeft = pillCenter - pillW / 2;
+    const auraW = pillW * 1.24;
+    const auraLeft = auraCenter - auraW / 2;
+
+    const dentScaleX = 1 + dent * 0.16;
+    const dentScaleY = 1 - dent * 0.24;
+    const dentY = Math.max(0, dent) * 3.2;
+
+    const scaleX = Math.max(0.82, Math.min(1.5, stretchX * dentScaleX));
+    const scaleY = Math.max(0.66, Math.min(1.24, stretchY * dentScaleY));
+
+    pill.style.transform =
+      `translate3d(${pillLeft.toFixed(2)}px,${dentY.toFixed(2)}px,0) scale(${scaleX.toFixed(3)},${scaleY.toFixed(3)}) skewX(${skewX.toFixed(2)}deg)`;
+
+    const auraScaleX = 1 + (scaleX - 1) * 1.35;
+    const auraScaleY = 1 - (1 - scaleY) * 0.85;
+    aura.style.transform =
+      `translate3d(${auraLeft.toFixed(2)}px,${(dentY * 0.6).toFixed(2)}px,0) scale(${auraScaleX.toFixed(3)},${auraScaleY.toFixed(3)})`;
+  }
+
+  function startLoop(){
+    if (rafId) return;
+    const tick = () => {
+      let moving = false;
+
+      const targetDent = isPressingIcon ? 1 : 0;
+      dentVel += (targetDent - dent) * 0.45;
+      dentVel *= 0.64;
+      dent += dentVel;
+      if (Math.abs(dent) > 0.0015 || Math.abs(dentVel) > 0.0015 || isPressingIcon){
+        moving = true;
+      } else {
+        dent = 0;
+        dentVel = 0;
+      }
+
+      if (isDragging){
+        moving = true;
+        pillCenter += (pillTarget - pillCenter) * 0.44;
+        auraCenter += (pillCenter - auraCenter) * 0.17;
+
+        stretchX += (targetStretchX - stretchX) * 0.32;
+        stretchY += (targetStretchY - stretchY) * 0.32;
+        skewX += (targetSkewX - skewX) * 0.3;
+
+        targetStretchX += (1 - targetStretchX) * 0.18;
+        targetStretchY += (1 - targetStretchY) * 0.18;
+        targetSkewX += (0 - targetSkewX) * 0.2;
+
+        const idx = findNearestIndex(pillCenter);
+        if (idx !== nearIdx) updateHighlight(idx, false);
+      } else {
+        const force = (pillTarget - pillCenter) * 0.22;
+        pillVel = (pillVel + force) * 0.72;
+        pillCenter += pillVel;
+
+        const disp = Math.abs(pillTarget - pillCenter);
+        const velAbs = Math.abs(pillVel);
+        const velStretch = Math.min(0.32, velAbs * 0.036 + disp * 0.0022);
+
+        targetStretchX = 1 + velStretch;
+        targetStretchY = 1 - velStretch * 0.44;
+        targetSkewX = Math.max(-5, Math.min(5, pillVel * 0.45));
+
+        stretchX += (targetStretchX - stretchX) * 0.28;
+        stretchY += (targetStretchY - stretchY) * 0.28;
+        skewX += (targetSkewX - skewX) * 0.26;
+
+        auraCenter += (pillCenter - auraCenter) * 0.14;
+
+        if (disp < 0.08 && velAbs < 0.08 &&
+            Math.abs(stretchX - 1) < 0.004 &&
+            Math.abs(stretchY - 1) < 0.004){
+          pillCenter = pillTarget;
+          pillVel = 0;
+          stretchX = 1;
+          stretchY = 1;
+          skewX = 0;
+          auraCenter += (pillCenter - auraCenter) * 0.25;
+        } else {
+          moving = true;
+        }
+      }
+
+      applyTransforms();
+
+      if (moving || isDragging || Math.abs(dent) > 0.0015 || Math.abs(dentVel) > 0.0015 || isPressingIcon){
+        rafId = requestAnimationFrame(tick);
+      } else {
+        rafId = null;
+        applyTransforms();
+      }
+    };
+    rafId = requestAnimationFrame(tick);
+  }
+
+  function getPointerLocalX(e){
+    if (!innerRect) innerRect = navInner.getBoundingClientRect();
+    return e.clientX - innerRect.left;
+  }
+
+  function onPointerDown(e){
+    if (e.pointerType === 'mouse' && e.button !== 0) return;
+    measure();
+    isDragging = true;
+    moved = false;
+    pointerId = e.pointerId;
+    navInner.classList.add('is-dragging');
+
+    try { navInner.setPointerCapture(pointerId); } catch(err){}
+
+    const x = getPointerLocalX(e);
+    startX = x;
+    lastX = x;
+    lastMoveTime = performance.now();
+    downLocalX = x;
+    downIdx = findNearestIndex(x);
+
+    isPressingIcon = true;
+    navInner.classList.add('is-pressing');
+    const pressBtn = items[downIdx] && items[downIdx].el;
+    if (pressBtn) pressBtn.classList.add('is-pressing');
+
+    pillTarget = clampRubber(x, minCenter, maxCenter);
+    targetStretchX = 1.06;
+    targetStretchY = 0.95;
+
+    updateHighlight(findNearestIndex(pillTarget), false);
+    startLoop();
+  }
+
+  function onPointerMove(e){
+    if (!isDragging || e.pointerId !== pointerId) return;
+    e.preventDefault();
+
+    const x = getPointerLocalX(e);
+    if (!moved && Math.abs(x - startX) > 4){
+      moved = true;
+      isPressingIcon = false;
+      navInner.classList.remove('is-pressing');
+      items.forEach(el => el.classList.remove('is-pressing'));
+    }
+
+    const now = performance.now();
+    const dt = Math.max(8, now - lastMoveTime);
+    const vx = ((x - lastX) / dt) * 16;
+
+    pillTarget = clampRubber(x, minCenter, maxCenter);
+
+    const stretch = Math.min(0.34, Math.abs(vx) * 0.03);
+    targetStretchX = 1 + stretch;
+    targetStretchY = 1 - stretch * 0.45;
+    targetSkewX = Math.max(-6, Math.min(6, vx * 0.42));
+
+    lastX = x;
+    lastMoveTime = now;
+
+    const idx = findNearestIndex(pillTarget);
+    if (idx !== nearIdx) updateHighlight(idx, false);
+
+    startLoop();
+  }
+
+  function finishPointer(e){
+    if (!isDragging || (e && e.pointerId !== pointerId)) return;
+    const isCancel = !e || e.type === 'pointercancel';
+
+    isDragging = false;
+    navInner.classList.remove('is-dragging');
+    try {
+      if (pointerId !== null && navInner.hasPointerCapture(pointerId)){
+        navInner.releasePointerCapture(pointerId);
+      }
+    } catch(err){}
+
+    const wasTap = !moved && !isCancel;
+    const finalIdx = isCancel
+      ? activeIdx
+      : (wasTap ? findNearestIndex(downLocalX) : findNearestIndex(pillTarget));
+
+    isPressingIcon = false;
+    navInner.classList.remove('is-pressing');
+    items.forEach(el => el.classList.remove('is-pressing'));
+
+    pillTarget = metrics[finalIdx].centerX;
+
+    if (wasTap){
+      const btn = items[finalIdx] && items[finalIdx].el;
+      if (btn) jellyIcon(btn);
+    }
+
+    setActiveIndex(finalIdx);
+
+    if (!isCancel){
+      const pageName = items[finalIdx].dataset.page;
+      if (pageName){
+        showPage(pageName);
+      }
+    }
+
+    startLoop();
+    pointerId = null;
+  }
+
+  navInner.addEventListener('pointerdown', onPointerDown, { passive: true });
+  navInner.addEventListener('pointermove', onPointerMove, { passive: false });
+  navInner.addEventListener('pointerup', finishPointer);
+  navInner.addEventListener('pointercancel', finishPointer);
+
+  items.forEach((btn) => {
+    btn.addEventListener('click', e => {
+      if (e.detail === 0){
+        measure();
+        const idx = items.indexOf(btn);
+        if (idx === -1) return;
+
+        setActiveIndex(idx);
+        pillTarget = metrics[idx].centerX;
+
+        jellyIcon(btn);
+
+        if (Math.abs(pillTarget - pillCenter) > 1) startLoop();
+        else applyTransforms();
+
+        showPage(btn.dataset.page);
+      }
+    });
+  });
+
+  window.addEventListener('resize', () => {
+    measure();
+    if (metrics[activeIdx]){
+      pillTarget = metrics[activeIdx].centerX;
+      pillCenter = pillTarget;
+      auraCenter = pillCenter;
+      applyTransforms();
+    }
+  });
+  window.addEventListener('orientationchange', () => {
+    setTimeout(() => {
+      measure();
+      if (metrics[activeIdx]){
+        pillTarget = metrics[activeIdx].centerX;
+        pillCenter = pillTarget;
+        auraCenter = pillCenter;
+        applyTransforms();
+      }
+    }, 120);
+  });
+
+  function syncToPage(name, immediate){
+    measure();
+    const idx = items.findIndex(el => el.dataset.page === name);
+    if (idx === -1) return;
+    activeIdx = idx;
+    nearIdx = idx;
+    items.forEach((el, i) => {
+      el.classList.toggle('active', i === idx);
+      el.classList.remove('liquid-near');
+    });
+    if (!metrics[idx]) return;
+    pillTarget = metrics[idx].centerX;
+    if (immediate){
+      pillCenter = pillTarget;
+      auraCenter = pillTarget;
+      pillVel = 0;
+      stretchX = 1;
+      stretchY = 1;
+      skewX = 0;
+      applyTransforms();
+    } else {
+      startLoop();
+    }
+  }
+
+  setTimeout(() => syncToPage('home', true), 0);
+
+  return { syncToPage, measure };
+})();
+
+/* ============ NAVIGASI ============ */
+function updateDocumentTitle(name, productName){
+  const base = "Xiulin4kMods.ID — Official Download Platform";
+  const map = {
+    home: base,
+    aplikasi: "Aplikasi — " + base,
+    game: "Game — " + base,
+    search: "Cari — " + base,
+    owner: "Owner — " + base,
+    notif: "Notifikasi — " + base
+  };
+  if (name === "detail" && productName){
+    document.title = productName + " — " + base;
+  } else {
+    document.title = map[name] || base;
+  }
+}
+
+function showPage(name, productName, options){
+  options = options || {};
+  if (name !== "search") blurSearchKeyboard();
+
+  if (name === "notif"){
+    if (currentPage !== "notif") notifReturnPage = currentPage || "home";
+  }
+  if (name === "detail"){
+    if (currentPage !== "detail") detailReturnPage = currentPage || "home";
+  }
+
+  document.querySelectorAll(".page").forEach(p => p.classList.remove("active"));
+  const target = document.getElementById("page-" + name);
+  if (target) target.classList.add("active");
+
+  let navActiveName = name;
+  if (name === "detail") navActiveName = detailReturnPage || "home";
+  else if (name === "notif") navActiveName = notifReturnPage || "home";
+
+  if (VALID_PAGES.includes(navActiveName)){
+    document.querySelectorAll(".nav-item").forEach(n => n.classList.toggle("active", n.dataset.page === navActiveName));
+  } else {
+    document.querySelectorAll(".nav-item").forEach(n => n.classList.remove("active"));
+  }
+
+  const bell = document.getElementById("notifyBtn");
+  if (bell) bell.classList.toggle("active", name === "notif");
+
+  window.scrollTo({top:0, behavior:"smooth"});
+  currentPage = name;
+  updateDocumentTitle(name, productName);
+
+  if (name !== "detail") resetShareMeta();
+
+  if (name !== "detail" && name !== "notif" && !options.fromRouter){
+    setHash("#page/detail/" + name);
+  }
+  if (name === "notif" && !options.fromRouter){
+    setHash("#page/detail/notif");
+  }
+
+  if (name === 'home'){ renderHome(); renderPopularApps(); renderPopularGames(); }
+  else if (name === 'aplikasi') renderApps();
+  else if (name === 'game') renderGames();
+  else if (name === 'search') setTimeout(() => searchInput.focus(), 120);
+  else if (name === 'notif'){
+    renderNotifPage();
+    updateAdminButtonsUI();
+    setTimeout(markNotifSeen, 250);
+  }
+
+  try {
+    if (typeof liquidNav !== 'undefined' && liquidNav && typeof liquidNav.syncToPage === 'function'){
+      if (['home','aplikasi','game','search','owner'].includes(navActiveName)){
+        liquidNav.syncToPage(navActiveName, options.immediate === true);
+      }
+    }
+  } catch(err){}
+}
+
+document.querySelectorAll("[data-page-link]").forEach(el => {
+  el.addEventListener("click", e => {
+    e.preventDefault();
+    const target = el.dataset.pageLink;
+    showPage(target);
+  });
+});
+
+/* ============ DETAIL ============ */
+const detailBanner = document.getElementById("detailBanner");
+const detailCategory = document.getElementById("detailCategory");
+const detailVersion = document.getElementById("detailVersion");
+const detailTitle = document.getElementById("detailTitle");
+const detailSizeLabel = document.getElementById("detailSizeLabel");
+const detailDownloads = document.getElementById("detailDownloads");
+const detailSizeStat = document.getElementById("detailSizeStat");
+const detailUpdated = document.getElementById("detailUpdated");
+const detailDesc = document.getElementById("detailDesc");
+const detailFeatures = document.getElementById("detailFeatures");
+const detailDownloadBtn = document.getElementById("detailDownloadBtn");
+
+function openDetail(id, options){
+  options = options || {};
+  const p = products.find(x => x.id === id);
+  if (!p) return;
+  currentProduct = p;
+  detailReturnPage = (currentPage === "detail") ? detailReturnPage : currentPage;
+
+  detailBanner.style.backgroundImage = `url('${getBanner(p)}')`;
+  detailCategory.textContent = p.category;
+  detailVersion.textContent = (p.version || "v1.0");
+  detailTitle.textContent = p.title;
+  detailSizeLabel.textContent = `Size: ${p.size || "—"}`;
+  detailSizeStat.textContent = p.size || "—";
+
+  detailUpdated.textContent = getUpdatedLabel(p);
+
+  detailDesc.textContent = p.desc || "Instal dan gunakan aplikasi dengan bijak.";
+  detailDownloads.textContent = effectiveDownloads(p).toLocaleString("id-ID");
+
+  if (p.download){
+    detailDownloadBtn.href = p.download;
+  } else {
+    detailDownloadBtn.href = "#";
+  }
+
+  const feats = p.features && p.features.length ? p.features : [
+    "Unlock fitur premium","Tanpa watermark","Bebas iklan & limit"
+  ];
+  detailFeatures.innerHTML = feats.map(f => `
+    <div class="feature-item">
+      <span class="feature-tag"><svg viewBox="0 0 24 24"><path d="m5 13 4 4L19 7"/></svg></span>
+      <span>${f}</span>
+    </div>
+  `).join("");
+
+  showPage("detail", p.title, options);
+
+  if (!options.fromRouter){
+    setHash("#page/detail/" + slugify(p.title));
+  }
+
+  updateShareMeta(p);
+}
+
+document.addEventListener("click", e => {
+  const card = e.target.closest(".app-card, .rank-card, .open-product");
+  if (!card) return;
+  const id = card.dataset.id || card.querySelector(".open-product")?.dataset.id;
+  if (id) openDetail(id);
+});
+
+document.getElementById("detailBack").addEventListener("click", () => showPage(detailReturnPage || "home"));
+
+detailDownloadBtn.addEventListener("click", e => {
+  if (!currentProduct || !currentProduct.download){
+    e.preventDefault();
+    return;
+  }
+  countDownload(currentProduct.id);
+});
+
+function updateLiveUploadLabels(){
+  document.querySelectorAll('[data-up-id]').forEach(el => {
+    const p = products.find(x => x.id === el.dataset.upId);
+    if (p) el.textContent = getUpdatedLabel(p);
+  });
+  if (currentPage === 'detail' && currentProduct && detailUpdated){
+    detailUpdated.textContent = getUpdatedLabel(currentProduct);
+  }
+  if (isAdmin && adminModal && adminModal.classList.contains('show')){
+    adminProdList.querySelectorAll('.admin-prod-info small').forEach((el) => {
+      const item = el.closest('.admin-prod-item');
+      const btn = item && item.querySelector('[data-reset-id]');
+      if (!btn) return;
+      const p = products.find(x => x.id === btn.dataset.resetId);
+      if (p) el.textContent = `${p.category} • ${getUpdatedLabel(p)}`;
+    });
+  }
+  if (currentPage === 'notif'){
+    renderNotifPage();
+  }
+}
+setInterval(updateLiveUploadLabels, 1000);
+
+/* ============ SHARE ============ */
+const shareModal = document.getElementById('shareModal');
+const sharePreviewImg = document.getElementById('sharePreviewImg');
+const sharePreviewTitle = document.getElementById('sharePreviewTitle');
+const sharePreviewCat = document.getElementById('sharePreviewCat');
+const sharePreviewDesc = document.getElementById('sharePreviewDesc');
+const sharePreviewFeatures = document.getElementById('sharePreviewFeatures');
+const shareClose = document.getElementById('shareClose');
+
+function showToast(msg){
+  let t = document.getElementById('shareToast');
+  if (!t){
+    t = document.createElement('div');
+    t.id = 'shareToast';
+    t.className = 'share-toast';
+    document.body.appendChild(t);
+  }
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(t._timer);
+  t._timer = setTimeout(() => t.classList.remove('show'), 2400);
+}
+
+function buildShareText(p){
+  const feats = (p.features && p.features.length ? p.features : []).map(f => '• ' + f).join('\n');
+  let text = `📦 ${p.title}\n`;
+  text += `📂 ${p.category} • ${(p.version || 'v1.0')}\n\n`;
+  if (p.desc) text += `${p.desc}\n\n`;
+  if (feats) text += `✨ Fitur Mod:\n${feats}\n\n`;
+  text += `🔗 Download di Xiulin4kMods.ID`;
+  return text;
+}
+
+function openShareModal(){
+  if (!currentProduct) return;
+  const p = currentProduct;
+  sharePreviewImg.src = getBanner(p);
+  sharePreviewImg.alt = p.title;
+  sharePreviewTitle.textContent = p.title;
+  sharePreviewCat.textContent = p.category;
+  sharePreviewDesc.textContent = p.desc || '';
+  const feats = p.features && p.features.length ? p.features : ['Fitur premium terbuka','Tanpa iklan','Bebas watermark'];
+  sharePreviewFeatures.innerHTML = feats.map(f => `<span>${f}</span>`).join('');
+  shareModal.classList.add('show');
+  shareModal.setAttribute('aria-hidden','false');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeShareModal(){
+  shareModal.classList.remove('show');
+  shareModal.setAttribute('aria-hidden','true');
+  document.body.style.overflow = '';
+}
+
+function loadImageSafe(url){
+  return new Promise(resolve => {
+    if (!url) return resolve(null);
+    const img = new Image();
+    img.crossOrigin = 'anonymous';
+    let done = false;
+    const finish = v => { if (!done){ done = true; resolve(v); } };
+    img.onload = () => finish(img);
+    img.onerror = () => finish(null);
+    setTimeout(() => finish(null), 4000);
+    img.src = url;
+  });
+}
+
+function roundRect(ctx, x, y, w, h, r){
+  ctx.beginPath();
+  ctx.moveTo(x + r, y);
+  ctx.lineTo(x + w - r, y);
+  ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+  ctx.lineTo(x + w, y + h - r);
+  ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+  ctx.lineTo(x + r, y + h);
+  ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+  ctx.lineTo(x, y + r);
+  ctx.quadraticCurveTo(x, y, x + r, y);
+  ctx.closePath();
+}
+
+function drawImageCover(ctx, img, dx, dy, dw, dh){
+  const ir = img.width / img.height;
+  const dr = dw / dh;
+  let sx, sy, sw, sh;
+  if (ir > dr){
+    sh = img.height;
+    sw = sh * dr;
+    sx = (img.width - sw) / 2;
+    sy = 0;
+  } else {
+    sw = img.width;
+    sh = sw / dr;
+    sx = 0;
+    sy = (img.height - sh) / 2;
+  }
+  ctx.drawImage(img, sx, sy, sw, sh, dx, dy, dw, dh);
+}
+
+function wrapText(ctx, text, x, y, maxWidth, lineHeight){
+  const words = String(text || '').split(' ');
+  let line = '';
+  let currentY = y;
+  for (let i = 0; i < words.length; i++){
+    const testLine = line + words[i] + ' ';
+    if (ctx.measureText(testLine).width > maxWidth && line !== ''){
+      ctx.fillText(line.trim(), x, currentY);
+      line = words[i] + ' ';
+      currentY += lineHeight;
+    } else {
+      line = testLine;
+    }
+  }
+  if (line.trim()) ctx.fillText(line.trim(), x, currentY);
+}
+
+async function generateShareCardBlob(p){
+  const W = 1200, H = 630;
+  const canvas = document.createElement('canvas');
+  canvas.width = W;
+  canvas.height = H;
+  const ctx = canvas.getContext('2d');
+
+  const bgGrad = ctx.createLinearGradient(0, 0, W, H);
+  bgGrad.addColorStop(0, '#1a1109');
+  bgGrad.addColorStop(1, '#0d0807');
+  ctx.fillStyle = bgGrad;
+  ctx.fillRect(0, 0, W, H);
+
+  const bannerImg = await loadImageSafe(getBanner(p));
+  if (bannerImg){
+    ctx.save();
+    ctx.globalAlpha = 0.9;
+    drawImageCover(ctx, bannerImg, W * 0.5, 0, W * 0.5, H);
+    ctx.restore();
+
+    const overlay = ctx.createLinearGradient(0, 0, W, 0);
+    overlay.addColorStop(0, 'rgba(13,8,7,1)');
+    overlay.addColorStop(0.55, 'rgba(13,8,7,0.92)');
+    overlay.addColorStop(0.85, 'rgba(13,8,7,0.35)');
+    overlay.addColorStop(1, 'rgba(13,8,7,0.15)');
+    ctx.fillStyle = overlay;
+    ctx.fillRect(0, 0, W, H);
+  }
+
+  ctx.fillStyle = '#e64a19';
+  ctx.fillRect(0, 0, 10, H);
+
+  const catText = String(p.category || '');
+  ctx.font = 'bold 20px Arial, sans-serif';
+  const catW = Math.min(300, ctx.measureText(catText).width + 40);
+  ctx.fillStyle = '#e64a19';
+  roundRect(ctx, 48, 48, catW, 46, 8);
+  ctx.fill();
+  ctx.fillStyle = '#ffffff';
+  ctx.textBaseline = 'middle';
+  ctx.fillText(catText, 68, 71);
+
+  ctx.textBaseline = 'alphabetic';
+  ctx.fillStyle = '#ffffff';
+  ctx.font = 'bold 68px Arial, sans-serif';
+  wrapText(ctx, String(p.title || ''), 48, 190, 620, 72);
+
+  ctx.fillStyle = '#d6ccc2';
+  ctx.font = '24px Arial, sans-serif';
+  wrapText(ctx, p.desc || '', 48, 310, 620, 32);
+
+  ctx.fillStyle = '#ff7b3d';
+  ctx.font = 'bold 22px Arial, sans-serif';
+  ctx.fillText('✨ Fitur Mod', 48, 420);
+
+  ctx.fillStyle = '#f0b28e';
+  ctx.font = '20px Arial, sans-serif';
+  const feats = (p.features || []).slice(0, 4);
+  feats.forEach((f, i) => {
+    wrapText(ctx, '• ' + f, 48, 455 + i * 32, 620, 26);
+  });
+
+  ctx.fillStyle = '#e64a19';
+  ctx.font = 'bold 22px Arial, sans-serif';
+  ctx.fillText('Xiulin4kMods.ID', 48, 592);
+
+  ctx.fillStyle = '#a79c91';
+  ctx.font = '14px Arial, sans-serif';
+  ctx.fillText('Official Download Platform', 48, 615);
+
+  return new Promise(resolve => {
+    canvas.toBlob(blob => resolve(blob), 'image/png', 0.92);
+  });
+}
+
+async function generateShareCardFile(p){
+  try {
+    const blob = await generateShareCardBlob(p);
+    if (!blob) return null;
+    return new File([blob], slugify(p.title) + '-xiulin4kmods.png', { type: 'image/png' });
+  } catch(e){
+    console.warn('[Xiulin] generate card error', e);
+    return null;
+  }
+}
+
+async function downloadShareCard(p){
+  try {
+    const blob = await generateShareCardBlob(p);
+    if (!blob){ showToast('Gagal membuat gambar kartu'); return; }
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = slugify(p.title) + '-xiulin4kmods.png';
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(() => URL.revokeObjectURL(url), 1500);
+    showToast('Kartu share berhasil diunduh!');
+  } catch(e){
+    showToast('Gagal mengunduh gambar.');
+  }
+}
+
+async function shareNativeWithBanner(p){
+  if (!navigator.share) return false;
+  const text = buildShareText(p) + '\n' + location.href;
+  const url = location.href;
+
+  const cardFile = await generateShareCardFile(p);
+  if (cardFile && typeof navigator.canShare === 'function'){
+    try {
+      if (navigator.canShare({ files: [cardFile] })){
+        await navigator.share({ title: p.title, text, url, files: [cardFile] });
+        return true;
+      }
+    } catch(e){
+      if (e && e.name === 'AbortError') return true;
+    }
+  }
+
+  try {
+    const bannerUrl = getBanner(p);
+    if (bannerUrl){
+      const res = await fetch(bannerUrl, { mode: 'cors', credentials: 'omit' });
+      if (res.ok){
+        const blob = await res.blob();
+        if (blob && blob.size > 0){
+          const type = blob.type || 'image/png';
+          const ext = (type.split('/')[1] || 'png').replace('jpeg','jpg');
+          const file = new File([blob], slugify(p.title) + '.' + ext, { type });
+          if (typeof navigator.canShare === 'function' && navigator.canShare({ files: [file] })){
+            await navigator.share({ title: p.title, text, url, files: [file] });
+            return true;
+          }
+        }
+      }
+    }
+  } catch(e){
+    if (e && e.name === 'AbortError') return true;
+  }
+
+  try {
+    await navigator.share({ title: p.title, text, url });
+    return true;
+  } catch(e){
+    if (e && e.name === 'AbortError') return true;
+    return false;
+  }
+}
+
+async function copyShareText(p){
+  const text = buildShareText(p) + '\n' + location.href;
+  try {
+    await navigator.clipboard.writeText(text);
+    return true;
+  } catch(e){
+    try {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      return true;
+    } catch(err){ return false; }
+  }
+}
+
+async function handleShare(platform){
+  const p = currentProduct;
+  if (!p) return;
+
+  if (platform === 'copy'){
+    const copied = await copyShareText(p);
+    showToast(copied ? 'Teks, fitur mod & link berhasil disalin.' : 'Gagal menyalin.');
+    return;
+  }
+
+  if (platform === 'download'){
+    await downloadShareCard(p);
+    return;
+  }
+
+  if (platform === 'whatsapp' || platform === 'telegram' || platform === 'native'){
+    if (navigator.share){
+      const shared = await shareNativeWithBanner(p);
+      if (shared){ closeShareModal(); return; }
+    }
+  }
+
+  const text = buildShareText(p) + '\n' + location.href;
+  const encText = encodeURIComponent(text);
+  const encUrl  = encodeURIComponent(location.href);
+
+  switch(platform){
+    case 'whatsapp':
+      window.open(`https://wa.me/?text=${encText}`, '_blank');
+      closeShareModal();
+      break;
+    case 'telegram':
+      window.open(`https://t.me/share/url?url=${encUrl}&text=${encodeURIComponent(buildShareText(p))}`, '_blank');
+      closeShareModal();
+      break;
+    case 'facebook':
+      window.open(`https://www.facebook.com/sharer/sharer.php?u=${encUrl}&quote=${encText}`, '_blank');
+      closeShareModal();
+      break;
+    case 'twitter':
+      window.open(`https://twitter.com/intent/tweet?text=${encText}`, '_blank');
+      closeShareModal();
+      break;
+    case 'native': {
+      const copied = await copyShareText(p);
+      showToast(copied ? 'Teks & link disalin. Unduh gambar kartu untuk tempel manual.' : 'Gagal menyalin.');
+      break;
+    }
+  }
+}
+
+shareClose.addEventListener('click', closeShareModal);
+shareModal.addEventListener('click', e => { if (e.target === shareModal) closeShareModal(); });
+document.querySelectorAll('.share-btn[data-share]').forEach(btn => {
+  btn.addEventListener('click', () => handleShare(btn.dataset.share));
+});
+
+document.getElementById("detailShare").addEventListener("click", openShareModal);
+
+/* ============ ROUTER ============ */
+const VALID_PAGES = ["home","aplikasi","game","search","owner","notif"];
+
+function routeFromHash(){
+  const raw = decodeURIComponent((location.hash || "").replace(/^#\/?/, "")).trim();
+
+  if (!raw){
+    if (currentPage !== "home") showPage("home", null, { fromRouter: true });
+    return;
+  }
+
+  const lower = raw.toLowerCase();
+
+  if (lower.startsWith("page/detail/")){
+    const name = raw.slice(12).replace(/\/+$/, "");
+    const lowerName = name.toLowerCase();
+
+    if (VALID_PAGES.includes(lowerName)){
+      if (currentPage !== lowerName) showPage(lowerName, null, { fromRouter: true });
+      return;
+    }
+
+    const p = findProductBySlug(name)
+           || products.find(x => x.id.toLowerCase() === lowerName);
+    if (p){
+      if (!(currentPage === "detail" && currentProduct && currentProduct.id === p.id)){
+        openDetail(p.id, { fromRouter: true });
+      }
+      return;
+    }
+
+    showPage("home", null, { fromRouter: true });
+    return;
+  }
+
+  if (lower.startsWith("page/")){
+    const name = lower.slice(5);
+    if (VALID_PAGES.includes(name)){
+      if (currentPage !== name) showPage(name, null, { fromRouter: true });
+      return;
+    }
+  }
+
+  if (lower.startsWith("detail/")){
+    const rest = raw.slice(7);
+    const p = findProductBySlug(rest)
+           || products.find(x => x.id.toLowerCase() === rest.toLowerCase());
+    if (p){
+      if (!(currentPage === "detail" && currentProduct && currentProduct.id === p.id)){
+        openDetail(p.id, { fromRouter: true });
+      }
+      return;
+    }
+    showPage("home", null, { fromRouter: true });
+    return;
+  }
+
+  if (VALID_PAGES.includes(lower)){
+    if (currentPage !== lower) showPage(lower, null, { fromRouter: true });
+    return;
+  }
+
+  const bySlug = findProductBySlug(raw);
+  if (bySlug){
+    if (!(currentPage === "detail" && currentProduct && currentProduct.id === bySlug.id)){
+      openDetail(bySlug.id, { fromRouter: true });
+    }
+    return;
+  }
+  const byId = products.find(x => x.id.toLowerCase() === lower);
+  if (byId){
+    if (!(currentPage === "detail" && currentProduct && currentProduct.id === byId.id)){
+      openDetail(byId.id, { fromRouter: true });
+    }
+    return;
+  }
+
+  showPage("home", null, { fromRouter: true });
+}
+
+window.addEventListener("hashchange", routeFromHash);
+window.addEventListener("popstate", routeFromHash);
+
+window.addEventListener("pageshow", function(){
+  try {
+    if (currentPage === "detail" && detailReturnPage){
+      if (typeof liquidNav !== 'undefined' && liquidNav && liquidNav.syncToPage){
+        liquidNav.syncToPage(detailReturnPage, true);
+      }
+    } else if (currentPage === "notif" && notifReturnPage){
+      if (typeof liquidNav !== 'undefined' && liquidNav && liquidNav.syncToPage){
+        liquidNav.syncToPage(notifReturnPage, true);
+      }
+    } else if (currentPage && VALID_PAGES.includes(currentPage)){
+      if (typeof liquidNav !== 'undefined' && liquidNav && liquidNav.syncToPage){
+        liquidNav.syncToPage(currentPage, true);
+      }
+    }
+  } catch(err){}
+});
+
+document.getElementById("notifyBtn").addEventListener("click", () => {
+  if (currentPage === "notif"){
+    showPage(notifReturnPage || "home");
+  } else {
+    showPage("notif");
+  }
+});
+
+const slides = document.querySelectorAll(".hero-slide");
+let slideIdx = 0;
+if (slides.length > 1){
+  setInterval(() => {
+    slides[slideIdx].classList.remove("active");
+    slideIdx = (slideIdx + 1) % slides.length;
+    slides[slideIdx].classList.add("active");
+  }, 5000);
+}
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+initProductTimestamps();
+document.addEventListener('DOMContentLoaded', () => {
+  initFirebase();
+  try { if (typeof liquidNav !== 'undefined' && liquidNav && liquidNav.measure) liquidNav.measure(); } catch(e){}
+  updateLiveUploadLabels();
+  updateAdminButtonsUI();
+  updateNotifBadge();
+  renderNotifPage();
+});
+routeFromHash();
+</script>
+</body>
+</html>
